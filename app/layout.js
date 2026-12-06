@@ -9,21 +9,24 @@ const outfit = Outfit({
 
 export const metadata = {
   metadataBase: new URL("https://shoaib-hassan-portfolio.vercel.app/"),
-  title: "Shoaib Hassan | Google Ads Expert",
+  title: "Shoaib Hassan | Google & Meta Ads Expert",
   description:
-    "Maximize your ROAS with data-driven Google Ads strategies. Managed $400K+ across global markets.",
+    "Performance marketing specialist managing over $1 million in ad spend across Google Ads and Meta Ads. Proven results for ecommerce and lead generation brands.",
   keywords: [
     "Google Ads Expert",
+    "Meta Ads Specialist",
+    "Facebook Ads Manager",
     "PPC Specialist",
-    "Digital Marketing",
+    "Performance Marketing",
     "Shoaib Hassan",
     "Google Ads Consultant",
-    "Performance Marketing",
+    "Ecommerce Ads",
+    "Lead Generation Ads",
   ],
   openGraph: {
-    title: "Shoaib Hassan | Google Ads Expert",
+    title: "Shoaib Hassan | Google & Meta Ads Expert",
     description:
-      "Maximize your ROAS with data-driven Google Ads strategies. Managed $400K+ across global markets.",
+      "Performance marketing specialist managing over $1 million in ad spend across Google Ads and Meta Ads.",
     url: "https://shoaib-hassan-portfolio.vercel.app/",
     siteName: "Shoaib Hassan Portfolio",
     images: [
@@ -31,7 +34,7 @@ export const metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Shoaib Hassan - Google Ads Expert",
+        alt: "Shoaib Hassan - Google & Meta Ads Expert",
       },
     ],
     locale: "en_US",
@@ -39,9 +42,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shoaib Hassan | Google Ads Expert",
+    title: "Shoaib Hassan | Google & Meta Ads Expert",
     description:
-      "Maximize your ROAS with data-driven Google Ads strategies. Managed $400K+ across global markets.",
+      "Performance marketing specialist managing over $1 million in ad spend across Google Ads and Meta Ads.",
     images: ["/og-image.png"],
   },
 };

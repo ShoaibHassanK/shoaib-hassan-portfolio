@@ -1,11 +1,12 @@
 .heroSection {
-    padding: 160px 0 80px;
+    padding: 140px 0 60px;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     position: relative;
     overflow: hidden;
+    background: linear-gradient(160deg, #f8fbff 0%, #ffffff 60%, #f0f7ff 100%);
 }
 
 .content {
@@ -13,33 +14,48 @@
     max-width: 900px;
     margin: 0 auto;
     z-index: 2;
+    padding: 0 20px;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(0, 102, 204, 0.08);
+    color: var(--accent);
+    border: 1px solid rgba(0, 102, 204, 0.2);
+    padding: 8px 20px;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 24px;
 }
 
 .headline {
-    font-size: 3.5rem;
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
     font-weight: 800;
-    line-height: 1.2;
+    line-height: 1.15;
     margin-bottom: 24px;
-    color: #003366;
-    /* Darker professional blue for visibility */
+    color: var(--headline-color);
     letter-spacing: -0.02em;
 }
 
 .subHeadline {
-    font-size: 1.25rem;
+    font-size: clamp(1rem, 2vw, 1.2rem);
     color: var(--text-secondary);
     margin-bottom: 40px;
-    line-height: 1.6;
-    max-width: 700px;
+    line-height: 1.7;
+    max-width: 680px;
     margin-left: auto;
     margin-right: auto;
 }
 
 .ctaGroup {
     display: flex;
-    gap: 20px;
+    gap: 16px;
     justify-content: center;
-    margin-bottom: 80px;
+    margin-bottom: 56px;
+    flex-wrap: wrap;
 }
 
 .primaryCta {
@@ -48,14 +64,14 @@
     padding: 16px 32px;
     border-radius: 8px;
     font-weight: 600;
-    font-size: 1.1rem;
+    font-size: 1rem;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 15px var(--accent-glow);
+    box-shadow: 0 4px 20px var(--accent-glow);
 }
 
 .primaryCta:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px var(--accent-glow);
+    box-shadow: 0 8px 30px var(--accent-glow);
 }
 
 .secondaryCta {
@@ -64,25 +80,69 @@
     padding: 16px 32px;
     border-radius: 8px;
     font-weight: 600;
-    font-size: 1.1rem;
-    border: 1px solid #ddd;
+    font-size: 1rem;
+    border: 1.5px solid #ddd;
     transition: all 0.3s ease;
 }
 
 .secondaryCta:hover {
     border-color: var(--accent);
     color: var(--accent);
-    background: rgba(0, 102, 204, 0.05);
+    background: rgba(0, 102, 204, 0.04);
+}
+
+.trustBar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    background: white;
+    border: 1px solid #e8edf5;
+    border-radius: 16px;
+    padding: 28px 40px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    flex-wrap: wrap;
+    row-gap: 20px;
+}
+
+.trustStat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 32px;
+}
+
+.trustValue {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.trustLabel {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.trustDivider {
+    width: 1px;
+    height: 40px;
+    background: #e8edf5;
 }
 
 .logoStrip {
     width: 100%;
     overflow: hidden;
     position: relative;
-    padding: 40px 0;
+    padding: 36px 0;
     border-top: 1px solid #eee;
-    border-bottom: 1px solid #eee;
     background: #fafafa;
+    margin-top: 60px;
 }
 
 .logoTrack {
@@ -92,7 +152,7 @@
 }
 
 .logoItem {
-    width: 200px;
+    width: 180px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -100,18 +160,28 @@
 }
 
 @keyframes scroll {
-    0% {
-        transform: translateX(0);
-    }
-
-    100% {
-        transform: translateX(-50%);
-    }
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-33.333%); }
 }
 
 @media (max-width: 768px) {
-    .headline {
-        font-size: 2.5rem;
+    .heroSection {
+        padding: 120px 0 40px;
+        min-height: auto;
+    }
+
+    .trustBar {
+        padding: 20px 16px;
+        gap: 0;
+    }
+
+    .trustStat {
+        padding: 0 16px;
+        min-width: calc(50% - 1px);
+    }
+
+    .trustDivider {
+        display: none;
     }
 
     .ctaGroup {
@@ -122,7 +192,14 @@
     .primaryCta,
     .secondaryCta {
         width: 100%;
-        max-width: 300px;
+        max-width: 320px;
         text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .trustStat {
+        min-width: calc(50% - 1px);
+        padding: 12px 8px;
     }
 }

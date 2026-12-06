@@ -5,11 +5,6 @@ import Image from 'next/image';
 import styles from './Hero.module.css';
 
 const CLIENTS = [
-    { name: "Client 1", src: "/client-1.png" },
-    { name: "Client 2", src: "/client-2.png" },
-    { name: "Client 3", src: "/client-3.png" },
-    { name: "Client 4", src: "/client-4.png" },
-    { name: "Client 5", src: "/client-5.png" },
     { name: "Infinite Orthodontics", src: "/logo-infinite-ortho.png" },
     { name: "Pure Raw Honey", src: "/logo-pure-raw-honey.png" },
     { name: "Rapid Performance", src: "/logo-rapid-performance.png" },
@@ -21,27 +16,50 @@ export default function Hero() {
     return (
         <section className={styles.heroSection}>
             <div className={`container ${styles.content}`}>
+                <div className={styles.badge}>
+                    Google Ads &amp; Meta Ads Specialist
+                </div>
                 <h1 className={styles.headline}>
-                    Google Ads Shouldn’t Feel Like a Gamble
+                    Turn Ad Spend Into Predictable Revenue
                 </h1>
                 <p className={styles.subHeadline}>
-                    Hi, I’m Shoaib Hassan If you’re spending on Google Ads and unsure what’s really working, I can help.
-                    I’ve spent the last 5 years managing Google Ads for businesses ranging from SMEs to large, multinational brands, overseeing $500K+ in ad spend across global markets.
+                    I'm Shoaib Hassan — a performance marketing specialist with 5+ years managing Google Ads and Meta Ads for ecommerce brands and local service businesses. Over $1 million in ad spend managed. Real results, no fluff.
                 </p>
 
                 <div className={styles.ctaGroup}>
                     <Link href="/book" className={styles.primaryCta}>
                         Get Your Free Audit
                     </Link>
-                    <Link href="/about" className={styles.secondaryCta}>
-                        Get to Know Me
+                    <Link href="#case-studies" className={styles.secondaryCta}>
+                        See My Work
                     </Link>
+                </div>
+
+                <div className={styles.trustBar}>
+                    <div className={styles.trustStat}>
+                        <span className={styles.trustValue}>$1M+</span>
+                        <span className={styles.trustLabel}>Ad Spend Managed</span>
+                    </div>
+                    <div className={styles.trustDivider} />
+                    <div className={styles.trustStat}>
+                        <span className={styles.trustValue}>20+</span>
+                        <span className={styles.trustLabel}>Active Clients</span>
+                    </div>
+                    <div className={styles.trustDivider} />
+                    <div className={styles.trustStat}>
+                        <span className={styles.trustValue}>5+</span>
+                        <span className={styles.trustLabel}>Years Experience</span>
+                    </div>
+                    <div className={styles.trustDivider} />
+                    <div className={styles.trustStat}>
+                        <span className={styles.trustValue}>10+</span>
+                        <span className={styles.trustLabel}>Countries Served</span>
+                    </div>
                 </div>
             </div>
 
             <div className={styles.logoStrip}>
                 <div className={styles.logoTrack}>
-                    {/* Duplicate logos for seamless scrolling */}
                     {[...CLIENTS, ...CLIENTS, ...CLIENTS].map((client, index) => (
                         <div key={index} className={styles.logoItem}>
                             <Image
@@ -49,7 +67,7 @@ export default function Hero() {
                                 alt={client.name}
                                 width={120}
                                 height={60}
-                                style={{ objectFit: 'contain', opacity: 0.8 }}
+                                style={{ objectFit: 'contain', opacity: 0.7 }}
                             />
                         </div>
                     ))}
