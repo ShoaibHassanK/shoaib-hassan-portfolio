@@ -3,8 +3,6 @@ import Hero from "@/components/Hero";
 import ProofDashboards from "@/components/ProofDashboards";
 import EcomClients from "@/components/EcomClients";
 import LeadGenClients from "@/components/LeadGenClients";
-import FeaturedWork from "@/components/FeaturedWork";
-import IndustryExperience from "@/components/IndustryExperience";
 import ChaosToProfit from "@/components/ChaosToProfit";
 import AuditSocialProof from "@/components/AuditSocialProof";
 import Footer from "@/components/Footer";
@@ -23,12 +21,6 @@ export default function Home() {
       </FadeIn>
       <FadeIn>
         <LeadGenClients />
-      </FadeIn>
-      <FadeIn>
-        <FeaturedWork />
-      </FadeIn>
-      <FadeIn>
-        <IndustryExperience />
       </FadeIn>
       <FadeIn>
         <ChaosToProfit />

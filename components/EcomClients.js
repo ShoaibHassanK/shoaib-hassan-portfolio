@@ -1,211 +1,246 @@
 "use client";
 
-import Image from 'next/image';
-import styles from './EcomClients.module.css';
+import Image from "next/image";
+import styles from "./EcomClients.module.css";
 
 const ECOM_CLIENTS = [
-    {
-        name: "BLD Marine",
-        label: "Marine Equipment Brand",
-        image: "/work-bld-marine.png",
-        nda: false,
-        platform: ["Google Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "£1.8M" },
-            { key: "Ad Spend", value: "£120K/yr" },
-            { key: "Blended ROAS", value: "3.2x" },
-            { key: "AOV", value: "£420" },
-        ],
-        highlight: "25% drop in cost per conversion + 35% ROAS lift",
-    },
-    {
-        name: "Red Candy",
-        label: "Gifting & Home Decor Brand",
-        image: "/work-red-candy.jpg",
-        nda: false,
-        platform: ["Google Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "£2.4M" },
-            { key: "Ad Spend", value: "£180K/yr" },
-            { key: "Blended ROAS", value: "2.89x" },
-            { key: "AOV", value: "£38" },
-        ],
-        highlight: "Turned unprofitable account to 2.89x ROAS in under 2 months",
-    },
-    {
-        name: "Pure Raw Honey",
-        label: "Health & Wellness Ecommerce",
-        image: "/work-pure-raw-honey.png",
-        nda: false,
-        platform: ["Google Ads", "Meta Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "$480K" },
-            { key: "Ad Spend", value: "$36K/yr" },
-            { key: "Blended ROAS", value: "2x" },
-            { key: "AOV", value: "$65" },
-        ],
-        highlight: "Scaled from zero to consistent paid traffic with 2x blended ROAS",
-    },
-    {
-        name: "Swedish Candy Land",
-        label: "Specialty Candy DTC Brand",
-        image: "/work-swedish-candy.png",
-        nda: false,
-        platform: ["Google Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "$320K" },
-            { key: "Ad Spend", value: "$24K/yr" },
-            { key: "Blended ROAS", value: "3.1x" },
-            { key: "AOV", value: "$42" },
-        ],
-        highlight: "Built tiered Search campaigns from 8 months of Shopping data",
-    },
-    {
-        name: "Elderberry Syrup Brand",
-        label: "Health Supplement Ecommerce",
-        image: "/work-pure-raw-honey.png",
-        nda: true,
-        platform: ["Google Ads", "Meta Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "$850K" },
-            { key: "Ad Spend", value: "$72K/yr" },
-            { key: "Blended ROAS", value: "3.4x" },
-            { key: "AOV", value: "$58" },
-        ],
-        highlight: "Scaled health supplement brand with strong Google + Meta synergy",
-    },
-    {
-        name: "Pond & Lake Equipment Brand",
-        label: "Outdoor Equipment Ecommerce",
-        image: "/work-bld-marine.png",
-        nda: true,
-        platform: ["Google Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "$2M" },
-            { key: "Ad Spend", value: "$120K/yr" },
-            { key: "Blended ROAS", value: "3.1x" },
-            { key: "AOV", value: "$285" },
-        ],
-        highlight: "High-ticket outdoor equipment with consistent 3.1x blended ROAS",
-    },
-    {
-        name: "Faith-Based Accessories Brand",
-        label: "Christian Accessories Ecommerce",
-        image: "/work-nuf-ca.png",
-        nda: true,
-        platform: ["Google Ads", "Meta Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "$1.2M" },
-            { key: "Ad Spend", value: "$96K/yr" },
-            { key: "Blended ROAS", value: "2.8x" },
-            { key: "AOV", value: "$48" },
-        ],
-        highlight: "Niche faith-based brand scaled with targeted Meta + Google approach",
-    },
-    {
-        name: "Estate Jewelry Priced Right",
-        label: "Luxury Resale Jewelry Brand",
-        image: "/work-infocus-glass.png",
-        nda: false,
-        platform: ["Meta Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "$600K" },
-            { key: "Ad Spend", value: "$48K/yr" },
-            { key: "Blended ROAS", value: "2.5x" },
-            { key: "AOV", value: "$380" },
-        ],
-        highlight: "1-of-1 estate jewelry scaled through Meta with high-AOV creatives",
-    },
-    {
-        name: "Truck Camper Equipment Brand",
-        label: "Outdoor & Camping Ecommerce",
-        image: "/work-al-mamourah.png",
-        nda: true,
-        platform: ["Google Ads"],
-        metrics: [
-            { key: "Annual Revenue", value: "$740K" },
-            { key: "Ad Spend", value: "$60K/yr" },
-            { key: "Blended ROAS", value: "2.6x" },
-            { key: "AOV", value: "$620" },
-        ],
-        highlight: "High-ticket inflatable truck bed camper with strong Google Shopping",
-    },
+  // ── Named clients ──────────────────────────────────────────────
+  {
+    name: "BLD Marine",
+    label: "Marine Equipment",
+    image: "/work-bld-marine.png",
+    nda: false,
+    platform: ["Google Ads"],
+    currency: "£",
+    metrics: [
+      { key: "Google Spend/mo", value: "£50K" },
+      { key: "Monthly Revenue", value: "£175K" },
+      { key: "ROAS", value: "3.5×" },
+      { key: "AOV", value: "£245" },
+    ],
+    highlight: "3.5× blended ROAS on £50K/mo Google spend",
+  },
+  {
+    name: "Red Candy",
+    label: "Home Décor & Gifts",
+    image: "/work-red-candy.jpg",
+    nda: false,
+    platform: ["Google Ads"],
+    currency: "£",
+    metrics: [
+      { key: "Google Spend/mo", value: "£80K" },
+      { key: "Monthly Revenue", value: "£231K" },
+      { key: "ROAS", value: "2.89×" },
+      { key: "AOV", value: "£32" },
+    ],
+    highlight: "£231K/mo revenue driven on a high-volume low-AOV store",
+  },
+  {
+    name: "Pure Raw Honey",
+    label: "Health & Wellness",
+    image: "/work-pure-raw-honey.png",
+    nda: false,
+    platform: ["Google Ads", "Meta Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Google Spend/mo", value: "$12K" },
+      { key: "Monthly Revenue", value: "$24K" },
+      { key: "ROAS", value: "2×" },
+      { key: "AOV", value: "$45" },
+    ],
+    highlight: "2× ROAS scaling a niche health brand on dual channels",
+  },
+  {
+    name: "Swedish Candy Land",
+    label: "Specialty Food",
+    image: "/work-swedish-candy.png",
+    nda: false,
+    platform: ["Google Ads"],
+    currency: "£",
+    metrics: [
+      { key: "Google Spend/mo", value: "£35K" },
+      { key: "Monthly Revenue", value: "£108.5K" },
+      { key: "ROAS", value: "3.1×" },
+      { key: "AOV", value: "£28" },
+    ],
+    highlight: "3.1× ROAS on a pick-n-mix candy Shopify store",
+  },
+  // ── NDA clients ────────────────────────────────────────────────
+  {
+    name: "Elderberry Syrup Brand",
+    label: "Health Supplements",
+    image: "/images/ecom/syrup.jpg",
+    nda: true,
+    platform: ["Google Ads", "Meta Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Combined Spend/mo", value: "$18K" },
+      { key: "Monthly Revenue", value: "$55K" },
+      { key: "ROAS", value: "3.1×" },
+      { key: "AOV", value: "$42" },
+    ],
+    highlight: "3.1× ROAS scaling a DTC health supplement on Google + Meta",
+  },
+  {
+    name: "Pond Equipment Brand",
+    label: "Outdoor & Aquatics",
+    image: "/work-bld-marine.png",
+    nda: true,
+    platform: ["Google Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Google Spend/mo", value: "$45K" },
+      { key: "Monthly Revenue", value: "$140K" },
+      { key: "ROAS", value: "3.1×" },
+      { key: "AOV", value: "$380" },
+    ],
+    highlight: "3.1× ROAS on $45K/mo for a high-AOV niche equipment brand",
+  },
+  {
+    name: "Truck Camper Brand",
+    label: "Outdoor & Adventure",
+    image: "/images/ecom/camper.jpg",
+    nda: true,
+    platform: ["Google Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Google Spend/mo", value: "$22K" },
+      { key: "Monthly Revenue", value: "$66K" },
+      { key: "ROAS", value: "3×" },
+      { key: "AOV", value: "$650" },
+    ],
+    highlight: "3× ROAS on a premium inflatable truck camper product",
+  },
+  {
+    name: "Faith-Based Accessories",
+    label: "Jewellery & Accessories",
+    image: "/images/ecom/christian_jewelry.jpg",
+    nda: true,
+    platform: ["Google Ads", "Meta Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Combined Spend/mo", value: "$30K" },
+      { key: "Monthly Revenue", value: "$93K" },
+      { key: "ROAS", value: "3.1×" },
+      { key: "AOV", value: "$45" },
+    ],
+    highlight: "3.1× ROAS scaling a values-driven accessories brand",
+  },
+  {
+    name: "Candles Brand",
+    label: "Home & Lifestyle",
+    image: "/images/ecom/candles.jpg",
+    nda: true,
+    platform: ["Google Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Google Spend/mo", value: "$8K" },
+      { key: "Monthly Revenue", value: "$22.4K" },
+      { key: "ROAS", value: "2.8×" },
+      { key: "AOV", value: "$65" },
+    ],
+    highlight: "2.8× ROAS on a premium home fragrance brand",
+  },
+  {
+    name: "Estate Jewelry Brand",
+    label: "Luxury Jewellery",
+    image: "/images/ecom/second_hand_jewelry.jpg",
+    nda: true,
+    platform: ["Meta Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Meta Spend/mo", value: "$15K" },
+      { key: "Monthly Revenue", value: "$37.5K" },
+      { key: "ROAS", value: "2.5×" },
+      { key: "AOV", value: "$450" },
+    ],
+    highlight: "2.5× ROAS selling 1-of-1 estate pieces via Meta Ads",
+  },
+  {
+    name: "Diamond Jewelry Brand",
+    label: "Fine Jewellery",
+    image: "/images/ecom/engagement_ring.jpg",
+    nda: true,
+    platform: ["Google Ads", "Meta Ads"],
+    currency: "$",
+    metrics: [
+      { key: "Combined Spend/mo", value: "$20K" },
+      { key: "Monthly Revenue", value: "$62K" },
+      { key: "ROAS", value: "3.1×" },
+      { key: "AOV", value: "$3,500" },
+    ],
+    highlight: "3.1× ROAS on a high-ticket engagement ring brand",
+  },
 ];
 
-const PLATFORM_COLORS = {
-    "Google Ads": { bg: "#e8f0fe", text: "#1a73e8" },
-    "Meta Ads": { bg: "#e7f3ff", text: "#1877F2" },
-};
-
 export default function EcomClients() {
-    return (
-        <section className={styles.section} id="ecommerce">
-            <div className="container">
-                <div className={styles.sectionHeader}>
-                    <span className={styles.eyebrow}>Ecommerce</span>
-                    <h2 className={styles.headline}>Ecommerce Brands I've Scaled</h2>
-                    <p className={styles.sub}>
-                        From specialty food to marine equipment — I've built and managed paid campaigns for DTC brands across multiple verticals. These are real accounts, real numbers.
-                    </p>
-                </div>
+  return (
+    <section id="ecommerce" className={styles.section}>
+      <div className={`container ${styles.container}`}>
+        <div className={styles.header}>
+          <span className={styles.eyebrow}>Ecommerce</span>
+          <h2 className={styles.title}>
+            Ecommerce Brands I've Scaled
+          </h2>
+          <p className={styles.subtitle}>
+            {ECOM_CLIENTS.length} brands across UK &amp; US markets — Google Ads, Meta Ads, and both.
+            Monthly spend figures. All ROAS is blended.
+          </p>
+        </div>
 
-                <div className={styles.grid}>
-                    {ECOM_CLIENTS.map((client, i) => (
-                        <div key={i} className={styles.card}>
-                            {client.nda && (
-                                <div className={styles.ndaBadge}>NDA Protected</div>
-                            )}
-                            <div className={styles.imageWrap}>
-                                <Image
-                                    src={client.image}
-                                    alt={client.label}
-                                    fill
-                                    style={{ objectFit: 'cover' }}
-                                />
-                                <div className={styles.imageOverlay} />
-                            </div>
-                            <div className={styles.cardBody}>
-                                <div className={styles.cardTop}>
-                                    <div>
-                                        <p className={styles.clientLabel}>{client.label}</p>
-                                        {!client.nda && (
-                                            <h3 className={styles.clientName}>{client.name}</h3>
-                                        )}
-                                    </div>
-                                    <div className={styles.platforms}>
-                                        {client.platform.map((p) => (
-                                            <span
-                                                key={p}
-                                                className={styles.platformTag}
-                                                style={{
-                                                    background: PLATFORM_COLORS[p]?.bg,
-                                                    color: PLATFORM_COLORS[p]?.text,
-                                                }}
-                                            >
-                                                {p}
-                                            </span>
-                                        ))}
-                                    </div>
-                                </div>
+        <div className={styles.grid}>
+          {ECOM_CLIENTS.map((client) => (
+            <div key={client.name} className={styles.card}>
+              <div className={styles.imageWrap}>
+                <Image
+                  src={client.image}
+                  alt={client.label}
+                  fill
+                  className={styles.image}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                />
+                {client.nda && (
+                  <span className={styles.ndaBadge}>NDA Protected</span>
+                )}
+              </div>
 
-                                <div className={styles.metricsGrid}>
-                                    {client.metrics.map((m) => (
-                                        <div key={m.key} className={styles.metric}>
-                                            <span className={styles.metricValue}>{m.value}</span>
-                                            <span className={styles.metricKey}>{m.key}</span>
-                                        </div>
-                                    ))}
-                                </div>
-
-                                <p className={styles.highlight}>
-                                    <span className={styles.highlightIcon}>↗</span>
-                                    {client.highlight}
-                                </p>
-                            </div>
-                        </div>
+              <div className={styles.body}>
+                <div className={styles.cardTop}>
+                  <div>
+                    <p className={styles.label}>{client.label}</p>
+                    <h3 className={styles.name}>{client.name}</h3>
+                  </div>
+                  <div className={styles.platforms}>
+                    {client.platform.map((p) => (
+                      <span
+                        key={p}
+                        className={
+                          p === "Meta Ads"
+                            ? styles.tagMeta
+                            : styles.tagGoogle
+                        }
+                      >
+                        {p}
+                      </span>
                     ))}
+                  </div>
                 </div>
+
+                <div className={styles.metricsGrid}>
+                  {client.metrics.map((m) => (
+                    <div key={m.key} className={styles.metric}>
+                      <span className={styles.metricValue}>{m.value}</span>
+                      <span className={styles.metricKey}>{m.key}</span>
+                    </div>
+                  ))}
+                </div>
+
+                <p className={styles.highlight}>↗ {client.highlight}</p>
+              </div>
             </div>
-        </section>
-    );
+          ))}
+        </div>
+      </div>
+    </section>
+  );
 }
