@@ -3,13 +3,6 @@
 import Image from "next/image";
 import styles from "./EcomClients.module.css";
 
-// MER = total monthly ad spend / (annual revenue / 12)
-// Shown as a benchmark — how much of monthly revenue goes to ads
-function calcMER(monthlySpend, annualRevenue) {
-  const monthlyRev = annualRevenue / 12;
-  return ((monthlySpend / monthlyRev) * 100).toFixed(1);
-}
-
 const ECOM_CLIENTS = [
   // ── Named clients ──────────────────────────────────────────────
   {
@@ -24,7 +17,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "17×" },
       { key: "AOV", value: "$970" },
       { key: "CAC", value: "$145" },
-      { key: "MER", value: `${calcMER(15000, 7000000)}%` },
     ],
     highlight: "25% decrease in blended CAC · 35% increase in ROAS",
   },
@@ -40,7 +32,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "2.9×" },
       { key: "AOV", value: "£71" },
       { key: "CAC", value: "£25" },
-      { key: "MER", value: `${calcMER(2500, 350000)}%` },
     ],
     highlight: "Maintained ROAS floor above 2.9× on a high-volume low-AOV store",
   },
@@ -56,7 +47,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "2×" },
       { key: "AOV", value: "$54" },
       { key: "CAC", value: "$27" },
-      { key: "MER", value: `${calcMER(3500, 275000)}%` },
     ],
     highlight: "2× ROAS scaling a niche health brand on Google + Meta",
   },
@@ -72,7 +62,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "6.5×" },
       { key: "AOV", value: "$61" },
       { key: "CAC", value: "$10" },
-      { key: "MER", value: `${calcMER(50000, 1500000)}%` },
     ],
     highlight: "6.5× blended ROAS on a pick-n-mix candy Shopify store",
   },
@@ -89,7 +78,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "7×" },
       { key: "AOV", value: "$249" },
       { key: "CAC", value: "$32" },
-      { key: "MER", value: `${calcMER(3000, 800000)}%` },
     ],
     highlight: "20% increase in ROAS · reduced CAC on a niche aquatics brand",
   },
@@ -105,7 +93,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "2.9×" },
       { key: "AOV", value: "$65" },
       { key: "CAC", value: "$37" },
-      { key: "MER", value: `${calcMER(2500, 325000)}%` },
     ],
     highlight: "New vs. returning customer segmentation · 30% decrease in new customer CAC",
   },
@@ -121,7 +108,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "6.5×" },
       { key: "AOV", value: "$1,820" },
       { key: "CAC", value: "$280" },
-      { key: "MER", value: `${calcMER(10000, 1500000)}%` },
     ],
     highlight: "30% increase in sales on a premium inflatable truck camper",
   },
@@ -137,7 +123,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "2.65×" },
       { key: "AOV", value: "$90" },
       { key: "CAC", value: "$35" },
-      { key: "MER", value: `${calcMER(60000, 1250000)}%` },
     ],
     highlight: "25% decrease in CAC · revenue growth on a values-driven accessories brand",
   },
@@ -153,7 +138,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "1.9×" },
       { key: "AOV", value: "$78" },
       { key: "CAC", value: "$42" },
-      { key: "MER", value: `${calcMER(13000, 300000)}%` },
     ],
     highlight: "20% increase in new customer acquisition on a premium candle brand",
   },
@@ -169,7 +153,6 @@ const ECOM_CLIENTS = [
       { key: "Blended ROAS", value: "3.3×" },
       { key: "AOV", value: "$1,215" },
       { key: "CAC", value: "$370" },
-      { key: "MER", value: `${calcMER(15000, 550000)}%` },
     ],
     highlight: "35% increase in new customer acquisition selling 1-of-1 estate pieces",
   },
@@ -181,11 +164,9 @@ const ECOM_CLIENTS = [
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
       { key: "Monthly Spend", value: "$35K ($15K+$20K)" },
-      { key: "Annual Revenue", value: "N/A" },
       { key: "Blended ROAS", value: "3.1×" },
       { key: "AOV", value: "$1,710" },
       { key: "CAC", value: "$545" },
-      { key: "MER", value: "N/A" },
     ],
     highlight: "30% increase in new customer acquisition on a high-ticket engagement ring brand",
   },
