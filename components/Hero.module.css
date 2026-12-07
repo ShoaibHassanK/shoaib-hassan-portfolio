@@ -135,6 +135,25 @@
     background: #e8edf5;
 }
 
+.verticalTags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.verticalTag {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: #f4f7fc;
+    border: 1px solid #e2e8f2;
+    border-radius: 100px;
+    padding: 5px 14px;
+    letter-spacing: 0.02em;
+}
+
 .logoStrip {
     width: 100%;
     overflow: hidden;

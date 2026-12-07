@@ -44,6 +44,40 @@
   line-height: 1.6;
 }
 
+/* ── Filter row ───────────────────────────────────────────────── */
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.filterBtn {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 100px;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  font-family: inherit;
+}
+
+.filterBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.filterActive {
+  background: var(--color-primary);
+  color: #fff !important;
+  border-color: var(--color-primary) !important;
+  font-weight: 600;
+}
+
 /* ── Grid ─────────────────────────────────────────────────────── */
 .grid {
   display: grid;

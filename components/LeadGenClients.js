@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import styles from "./LeadGenClients.module.css";
 
@@ -129,7 +130,7 @@ const LEADGEN_CLIENTS = [
     name: "HVAC Company",
     label: "Home Services",
     image: "/images/leadgen/hvac.jpg",
-    nda: false,
+    nda: true,
     platform: ["Google Ads"],
     metrics: [
       { key: "Monthly Spend", value: "$5,000" },
@@ -140,7 +141,23 @@ const LEADGEN_CLIENTS = [
   },
 ];
 
+const LEADGEN_FILTERS = ["All", "Healthcare", "Legal", "Home Services", "B2B", "Dental"];
+
 export default function LeadGenClients() {
+  const [activeFilter, setActiveFilter] = useState("All");
+
+  const filtered = activeFilter === "All"
+    ? LEADGEN_CLIENTS
+    : LEADGEN_CLIENTS.filter((c) => {
+        const l = c.label.toLowerCase();
+        if (activeFilter === "Healthcare") return l.includes("health") || l.includes("medical") || l.includes("psychiatry") || l.includes("pain") || l.includes("spine");
+        if (activeFilter === "Legal") return l.includes("legal");
+        if (activeFilter === "Home Services") return l.includes("cleaning") || l.includes("hvac") || l.includes("home");
+        if (activeFilter === "B2B") return l.includes("b2b") || l.includes("industrial") || l.includes("storage");
+        if (activeFilter === "Dental") return l.includes("dental") || l.includes("orthodont");
+        return true;
+      });
+
   return (
     <section id="lead-gen" className={styles.section}>
       <div className={`container ${styles.container}`}>
@@ -155,8 +172,20 @@ export default function LeadGenClients() {
           </p>
         </div>
 
+        <div className={styles.filterRow}>
+          {LEADGEN_FILTERS.map((f) => (
+            <button
+              key={f}
+              className={`${styles.filterBtn} ${activeFilter === f ? styles.filterActive : ""}`}
+              onClick={() => setActiveFilter(f)}
+            >
+              {f}
+            </button>
+          ))}
+        </div>
+
         <div className={styles.grid}>
-          {LEADGEN_CLIENTS.map((client) => (
+          {filtered.map((client) => (
             <div key={client.name} className={styles.card}>
               <div className={styles.imageWrap}>
                 <Image

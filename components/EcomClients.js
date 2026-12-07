@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import styles from "./EcomClients.module.css";
 
@@ -172,7 +173,23 @@ const ECOM_CLIENTS = [
   },
 ];
 
+const ECOM_FILTERS = ["All", "Jewellery", "Health & Wellness", "Home & Lifestyle", "Specialty Food", "Outdoor & Adventure", "Marine Equipment"];
+
 export default function EcomClients() {
+  const [activeFilter, setActiveFilter] = useState("All");
+
+  const filtered = activeFilter === "All"
+    ? ECOM_CLIENTS
+    : ECOM_CLIENTS.filter((c) => {
+        if (activeFilter === "Jewellery") return c.label.toLowerCase().includes("jewel") || c.label.toLowerCase().includes("jewelry");
+        if (activeFilter === "Health & Wellness") return c.label.toLowerCase().includes("health") || c.label.toLowerCase().includes("supplement");
+        if (activeFilter === "Home & Lifestyle") return c.label.toLowerCase().includes("home") || c.label.toLowerCase().includes("candle") || c.label.toLowerCase().includes("décor");
+        if (activeFilter === "Specialty Food") return c.label.toLowerCase().includes("food") || c.label.toLowerCase().includes("candy") || c.label.toLowerCase().includes("honey");
+        if (activeFilter === "Outdoor & Adventure") return c.label.toLowerCase().includes("outdoor") || c.label.toLowerCase().includes("aquatic") || c.label.toLowerCase().includes("camper");
+        if (activeFilter === "Marine Equipment") return c.label.toLowerCase().includes("marine");
+        return true;
+      });
+
   return (
     <section id="ecommerce" className={styles.section}>
       <div className={`container ${styles.container}`}>
@@ -187,8 +204,20 @@ export default function EcomClients() {
           </p>
         </div>
 
+        <div className={styles.filterRow}>
+          {ECOM_FILTERS.map((f) => (
+            <button
+              key={f}
+              className={`${styles.filterBtn} ${activeFilter === f ? styles.filterActive : ""}`}
+              onClick={() => setActiveFilter(f)}
+            >
+              {f}
+            </button>
+          ))}
+        </div>
+
         <div className={styles.grid}>
-          {ECOM_CLIENTS.map((client) => (
+          {filtered.map((client) => (
             <div key={client.name} className={styles.card}>
               <div className={styles.imageWrap}>
                 <Image

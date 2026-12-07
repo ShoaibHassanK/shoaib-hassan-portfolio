@@ -44,6 +44,40 @@
   line-height: 1.6;
 }
 
+/* ── Filter row ───────────────────────────────────────────────── */
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.filterBtn {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 100px;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+  font-family: inherit;
+}
+
+.filterBtn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.filterActive {
+  background: var(--color-primary);
+  color: #fff !important;
+  border-color: var(--color-primary) !important;
+  font-weight: 600;
+}
+
 /* ── Grid: 3 columns (3,3,3,1) ────────────────────────────────── */
 .grid {
   display: grid;
@@ -188,10 +222,10 @@
   border: 1px solid rgba(0, 130, 251, 0.25);
 }
 
-/* ── Metrics row: 3 items ─────────────────────────────────────── */
+/* ── Metrics row: auto-fit up to 4 items ──────────────────────── */
 .metricsRow {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
   gap: 1px;
   background: var(--color-border);
   border: 1px solid var(--color-border);

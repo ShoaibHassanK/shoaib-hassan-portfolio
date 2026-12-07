@@ -42,19 +42,25 @@ export default function Hero() {
                     </div>
                     <div className={styles.trustDivider} />
                     <div className={styles.trustStat}>
-                        <span className={styles.trustValue}>20+</span>
-                        <span className={styles.trustLabel}>Active Clients</span>
+                        <span className={styles.trustValue}>Avg. 25%</span>
+                        <span className={styles.trustLabel}>CAC Reduction</span>
+                    </div>
+                    <div className={styles.trustDivider} />
+                    <div className={styles.trustStat}>
+                        <span className={styles.trustValue}>21+</span>
+                        <span className={styles.trustLabel}>Clients Managed</span>
                     </div>
                     <div className={styles.trustDivider} />
                     <div className={styles.trustStat}>
                         <span className={styles.trustValue}>5+</span>
                         <span className={styles.trustLabel}>Years Experience</span>
                     </div>
-                    <div className={styles.trustDivider} />
-                    <div className={styles.trustStat}>
-                        <span className={styles.trustValue}>10+</span>
-                        <span className={styles.trustLabel}>Countries Served</span>
-                    </div>
+                </div>
+
+                <div className={styles.verticalTags}>
+                    {['eCommerce', 'Healthcare', 'Legal', 'Home Services', 'B2B'].map((v) => (
+                        <span key={v} className={styles.verticalTag}>{v}</span>
+                    ))}
                 </div>
             </div>
 
