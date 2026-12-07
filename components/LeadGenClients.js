@@ -10,13 +10,14 @@ const LEADGEN_CLIENTS = [
     label: "Multi-Location Healthcare",
     image: "/images/leadgen/nao-medical.jpg",
     nda: false,
-    platform: ["Google Ads"],
+    platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$120K" },
-      { key: "Leads", value: "4,200" },
-      { key: "CPL", value: "$28.57" },
+      { key: "Monthly Spend", value: "G: $50K · M: $5K" },
+      { key: "Cost Per Patient", value: "$62" },
+      { key: "Avg Ticket", value: "$175" },
+      { key: "Blended ROAS", value: "3×" },
     ],
-    highlight: "4,200 qualified patient leads at $28.57 CPL",
+    highlight: "35% decrease in cost per conversion",
   },
   {
     name: "Guardian Storage",
@@ -25,24 +26,25 @@ const LEADGEN_CLIENTS = [
     nda: false,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$85K" },
-      { key: "Leads", value: "3,100" },
-      { key: "CPL", value: "$27.42" },
+      { key: "Monthly Spend", value: "$12,000" },
+      { key: "Cost Per Lead", value: "$42" },
+      { key: "CAC", value: "$126" },
+      { key: "Avg Ticket", value: "$350" },
     ],
-    highlight: "3,100 storage leads under $28 CPL",
+    highlight: "CPL down 15% · lead volume up 25%",
   },
   {
-    name: "Al-Mamourah",
-    label: "Real Estate",
+    name: "Al-Mamourah Tailoring",
+    label: "Luxury Tailoring",
     image: "/images/leadgen/al-mamourah.jpg",
     nda: false,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$18K" },
-      { key: "Leads", value: "420" },
-      { key: "CPL", value: "$42.86" },
+      { key: "Monthly Spend", value: "$2,000" },
+      { key: "Cost Per Lead", value: "$42" },
+      { key: "Avg Ticket", value: "$1,500" },
     ],
-    highlight: "420 high-intent real estate leads",
+    highlight: "Lead volume increased by 45%",
   },
   {
     name: "Maid in the Shade",
@@ -51,24 +53,24 @@ const LEADGEN_CLIENTS = [
     nda: false,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$12K" },
-      { key: "Leads", value: "480" },
-      { key: "CPL", value: "$25.00" },
+      { key: "Monthly Spend", value: "$3,000" },
+      { key: "Cost Per Lead", value: "$46" },
+      { key: "Avg Ticket", value: "$450" },
     ],
-    highlight: "480 cleaning leads at $25 CPL",
+    highlight: "Leads increased by 20%",
   },
   {
     name: "Freeport Industries",
-    label: "Industrial Services",
+    label: "Industrial B2B",
     image: "/images/leadgen/freeport.jpg",
     nda: false,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$35K" },
-      { key: "Leads", value: "890" },
-      { key: "CPL", value: "$39.33" },
+      { key: "Monthly Spend", value: "$2,500" },
+      { key: "Cost Per Lead", value: "$285" },
+      { key: "Avg Ticket", value: "$800K" },
     ],
-    highlight: "890 B2B leads for an industrial services firm",
+    highlight: "10% month-on-month lead volume increase",
   },
   // ── NDA clients ────────────────────────────────────────────────
   {
@@ -76,13 +78,13 @@ const LEADGEN_CLIENTS = [
     label: "Legal Services",
     image: "/images/leadgen/law-firm.jpg",
     nda: true,
-    platform: ["Google Ads"],
+    platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$22K" },
-      { key: "Leads", value: "185" },
-      { key: "CPL", value: "$118.92" },
+      { key: "Monthly Spend", value: "G: $30K · M: $3K" },
+      { key: "Cost Per Lead", value: "$865" },
+      { key: "Avg Ticket", value: "$30,000" },
     ],
-    highlight: "185 qualified case leads for a competitive legal niche",
+    highlight: "30% more confirmed clients in 4 months from paid ads",
   },
   {
     name: "Orthodontics Practice",
@@ -91,11 +93,11 @@ const LEADGEN_CLIENTS = [
     nda: true,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$28K" },
-      { key: "Leads", value: "320" },
-      { key: "CPL", value: "$87.50" },
+      { key: "Monthly Spend", value: "$6,000" },
+      { key: "Cost Per Lead", value: "$280" },
+      { key: "Avg Ticket", value: "$4,000" },
     ],
-    highlight: "320 new patient leads for an orthodontics clinic",
+    highlight: "Lead volume increased by 15%",
   },
   {
     name: "Psychiatry Practice",
@@ -104,11 +106,11 @@ const LEADGEN_CLIENTS = [
     nda: true,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$15K" },
-      { key: "Leads", value: "290" },
-      { key: "CPL", value: "$51.72" },
+      { key: "Monthly Spend", value: "$10,000" },
+      { key: "Cost Per Lead", value: "$45" },
+      { key: "Avg Ticket", value: "$250" },
     ],
-    highlight: "290 patient leads for a psychiatry clinic",
+    highlight: "Lead volume increased by 25%",
   },
   {
     name: "Spine & Pain Clinic",
@@ -117,24 +119,24 @@ const LEADGEN_CLIENTS = [
     nda: true,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$19K" },
-      { key: "Leads", value: "410" },
-      { key: "CPL", value: "$46.34" },
+      { key: "Monthly Spend", value: "$3,000" },
+      { key: "Cost Per Lead", value: "$35" },
+      { key: "Avg Ticket", value: "$350" },
     ],
-    highlight: "410 leads for a spine and pain management clinic",
+    highlight: "Lead volume increased by 30%",
   },
   {
     name: "HVAC Company",
     label: "Home Services",
     image: "/images/leadgen/hvac.jpg",
-    nda: true,
+    nda: false,
     platform: ["Google Ads"],
     metrics: [
-      { key: "Ad Spend", value: "$25K" },
-      { key: "Leads", value: "680" },
-      { key: "CPL", value: "$36.76" },
+      { key: "Monthly Spend", value: "$5,000" },
+      { key: "Cost Per Lead", value: "$275" },
+      { key: "Avg Ticket", value: "$11,500" },
     ],
-    highlight: "680 HVAC service leads at $36.76 CPL",
+    highlight: "Lead volume increased by 5% month-on-month",
   },
 ];
 
@@ -149,7 +151,7 @@ export default function LeadGenClients() {
           </h2>
           <p className={styles.subtitle}>
             {LEADGEN_CLIENTS.length} businesses across healthcare, legal, home services, and B2B.
-            Spend, lead volume, and cost-per-lead.
+            Monthly spend, cost per lead, and average ticket size.
           </p>
         </div>
 
