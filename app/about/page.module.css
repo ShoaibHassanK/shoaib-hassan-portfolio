@@ -5,20 +5,22 @@
 }
 
 .pageTitle {
-    font-size: 3rem;
+    font-size: clamp(2rem, 4vw, 3rem);
     font-weight: 800;
-    margin-bottom: 20px;
+    margin-bottom: 16px;
     text-align: center;
     color: var(--headline-color);
-    /* Updated to headline color */
+    letter-spacing: -0.02em;
+    line-height: 1.15;
 }
 
 .intro {
     text-align: center;
     max-width: 600px;
-    margin: 0 auto 80px;
+    margin: 0 auto 60px;
     color: var(--text-secondary);
-    font-size: 1.1rem;
+    font-size: 1.05rem;
+    line-height: 1.65;
 }
 
 .timeline {
@@ -26,7 +28,7 @@
     max-width: 800px;
     margin: 0 auto;
     padding-left: 30px;
-    border-left: 2px solid #eee;
+    border-left: 2px solid rgba(0, 102, 204, 0.15);
 }
 
 .timelineItem {
@@ -74,11 +76,11 @@
 }
 
 .roleTitle {
-    font-size: 1.5rem;
+    font-size: 1.3rem;
     font-weight: 700;
     margin-bottom: 4px;
     color: var(--headline-color);
-    /* Updated to headline color */
+    letter-spacing: -0.01em;
 }
 
 .company {
@@ -95,7 +97,7 @@
 }
 
 .detailBlock {
-    border-left: 3px solid #eee;
+    border-left: 3px solid rgba(0, 102, 204, 0.12);
     padding-left: 15px;
 }
 

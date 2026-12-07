@@ -85,13 +85,6 @@
     box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
     background: white;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
-    min-height: 220px;
-    display: flex;
-    flex-direction: column;
-}
-
-.dashCard > * {
-    flex: 1;
 }
 
 .dashCard:hover {
