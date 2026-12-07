@@ -47,7 +47,7 @@ export default function Hero() {
                     </div>
                     <div className={styles.trustDivider} />
                     <div className={styles.trustStat}>
-                        <span className={styles.trustValue}>21+</span>
+                        <span className={styles.trustValue}>50+</span>
                         <span className={styles.trustLabel}>Clients Managed</span>
                     </div>
                     <div className={styles.trustDivider} />

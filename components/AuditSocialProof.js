@@ -61,9 +61,11 @@ export default function AuditSocialProof() {
                     <h3 className={styles.testimonialsHeadline}>Trusted by Business Owners in Industries Just Like Yours</h3>
                     {TESTIMONIALS.map((t, index) => (
                         <div key={index} className={styles.testimonialCard}>
+                            <div className={styles.testimonialStars}>★★★★★</div>
                             <p className={styles.testimonialText}>"{t.text}"</p>
-                            <div>
+                            <div className={styles.testimonialMeta}>
                                 <div className={styles.author}>{t.author}</div>
+                                <span className={styles.authorDot}>·</span>
                                 <div className={styles.authorRole}>{t.role}</div>
                             </div>
                         </div>

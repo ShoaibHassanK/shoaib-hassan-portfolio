@@ -26,10 +26,11 @@
 }
 
 .headline {
-    font-size: 2.5rem;
+    font-size: clamp(1.6rem, 3vw, 2rem);
     font-weight: 800;
     margin-bottom: 20px;
     color: var(--headline-color);
+    line-height: 1.2;
 }
 
 .text {
@@ -101,29 +102,50 @@
 
 .testimonialCard {
     background: white;
-    padding: 30px;
+    padding: 28px 28px 24px;
     border-radius: 16px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
     border-left: 4px solid var(--accent);
+    position: relative;
+}
+
+.testimonialStars {
+    display: flex;
+    gap: 2px;
+    margin-bottom: 10px;
+    color: #f59e0b;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
 }
 
 .testimonialText {
-    font-size: 1.1rem;
+    font-size: 1rem;
     font-style: italic;
-    color: #555555;
-    margin-bottom: 20px;
-    line-height: 1.6;
+    color: #444;
+    margin-bottom: 16px;
+    line-height: 1.65;
+}
+
+.testimonialMeta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
 .author {
     font-weight: 700;
     color: var(--headline-color);
-    font-size: 1rem;
+    font-size: 0.95rem;
 }
 
 .authorRole {
-    font-size: 0.9rem;
-    color: #777;
+    font-size: 0.82rem;
+    color: #888;
+}
+
+.authorDot {
+    color: #ccc;
+    font-size: 0.75rem;
 }
 
 @media (max-width: 768px) {
