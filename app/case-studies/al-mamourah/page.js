@@ -32,7 +32,7 @@ export default function AlMamourahCaseStudy() {
                             <div className={styles.statCard}>
                                 <TrendingDown className={styles.statIcon} />
                                 <div className={styles.statValue}>-25%</div>
-                                <div className={styles.statLabel}>Lead Volume (Planned)</div>
+                                <div className={styles.statLabel}>Cost Per Lead</div>
                             </div>
                             <div className={styles.statCard}>
                                 <TrendingUp className={styles.statIcon} />

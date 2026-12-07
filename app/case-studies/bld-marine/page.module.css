@@ -47,10 +47,11 @@
 }
 
 .title {
-    font-size: 3rem;
+    font-size: clamp(1.8rem, 4vw, 3rem);
     font-weight: 800;
     color: var(--headline-color);
     line-height: 1.2;
+    letter-spacing: -0.02em;
     margin-bottom: 40px;
 }
 
@@ -62,10 +63,10 @@
 }
 
 .statCard {
-    background: #f9f9f9;
+    background: #f0f7ff;
     padding: 24px;
     border-radius: 16px;
-    border: 1px solid #eee;
+    border: 1px solid rgba(0, 102, 204, 0.15);
 }
 
 .statIcon {
@@ -97,9 +98,10 @@
 }
 
 .sectionTitle {
-    font-size: 2rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
     font-weight: 700;
     color: var(--headline-color);
+    letter-spacing: -0.01em;
     margin-bottom: 24px;
 }
 
@@ -218,7 +220,7 @@
 
 @media (max-width: 768px) {
     .title {
-        font-size: 2rem;
+        font-size: clamp(1.5rem, 6vw, 2rem);
     }
 
     .statsGrid {

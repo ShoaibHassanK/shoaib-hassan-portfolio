@@ -12,9 +12,10 @@
 }
 
 .headline {
-    font-size: 2.5rem;
+    font-size: clamp(1.8rem, 3.5vw, 2.5rem);
     font-weight: 800;
     color: var(--headline-color);
+    letter-spacing: -0.02em;
     margin-bottom: 20px;
 }
 
@@ -73,9 +74,10 @@
 }
 
 .auditTitle {
-    font-size: 2rem;
+    font-size: clamp(1.6rem, 3vw, 2rem);
     font-weight: 700;
     color: var(--headline-color);
+    letter-spacing: -0.01em;
     margin-bottom: 30px;
     line-height: 1.3;
 }
