@@ -62,8 +62,8 @@ const ChaosToProfit = () => {
                 <div className={styles.gallerySection}>
                     <div className={styles.galleryHeaderWrapper}>
                         <h2 className={styles.galleryHeadline}>
-                            Trusted with <span className={styles.highlight}>$500K+ Ad Spend</span><br />
-                            <span className={styles.gallerySubheadline}>Results That Speak Louder Than Words</span>
+                            Trusted with <span className={styles.highlight}>Over $1M+ Ad Spend</span><br />
+                            <span className={styles.gallerySubheadline}>Real Dashboards. Real Results.</span>
                         </h2>
                     </div>
 
@@ -174,7 +174,7 @@ const ChaosToProfit = () => {
                                     </div>
 
                                     <div className={styles.statBadgeContainer}>
-                                        <span className={styles.statBadgeBlue}>$500K+ Ad Spend Managed</span>
+                                        <span className={styles.statBadgeBlue}>Over $1M Ad Spend Managed</span>
                                         <span className={styles.statBadgeGreen}>Avg. 25% CAC Reduction</span>
                                     </div>
                                 </div>

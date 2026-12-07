@@ -12,7 +12,7 @@ const ECOM_CLIENTS = [
     nda: false,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Monthly Spend", value: "$15K ($11K+$4K)" },
+      { key: "Monthly Spend", value: "G: $11K · M: $4K" },
       { key: "Annual Revenue", value: "$7M" },
       { key: "Blended ROAS", value: "17×" },
       { key: "AOV", value: "$970" },
@@ -42,7 +42,7 @@ const ECOM_CLIENTS = [
     nda: false,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Monthly Spend", value: "$3,500 ($2K+$1.5K)" },
+      { key: "Monthly Spend", value: "G: $2K · M: $1.5K" },
       { key: "Annual Revenue", value: "$275K" },
       { key: "Blended ROAS", value: "2×" },
       { key: "AOV", value: "$54" },
@@ -57,7 +57,7 @@ const ECOM_CLIENTS = [
     nda: false,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Monthly Spend", value: "$50K ($15K+$35K)" },
+      { key: "Monthly Spend", value: "G: $15K · M: $35K" },
       { key: "Annual Revenue", value: "$1.5M" },
       { key: "Blended ROAS", value: "6.5×" },
       { key: "AOV", value: "$61" },
@@ -69,7 +69,7 @@ const ECOM_CLIENTS = [
   {
     name: "Fish Farm Brand",
     label: "Outdoor & Aquatics",
-    image: "/images/ecom/syrup.jpg",
+    image: "/images/ecom/fish_farm.jpg",
     nda: true,
     platform: ["Google Ads"],
     metrics: [
@@ -103,7 +103,7 @@ const ECOM_CLIENTS = [
     nda: true,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Monthly Spend", value: "$10K ($5K+$5K)" },
+      { key: "Monthly Spend", value: "G: $5K · M: $5K" },
       { key: "Annual Revenue", value: "$1.5M" },
       { key: "Blended ROAS", value: "6.5×" },
       { key: "AOV", value: "$1,820" },
@@ -118,7 +118,7 @@ const ECOM_CLIENTS = [
     nda: true,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Monthly Spend", value: "$60K ($20K+$40K)" },
+      { key: "Monthly Spend", value: "G: $20K · M: $40K" },
       { key: "Annual Revenue", value: "$1.25M" },
       { key: "Blended ROAS", value: "2.65×" },
       { key: "AOV", value: "$90" },
@@ -133,7 +133,7 @@ const ECOM_CLIENTS = [
     nda: true,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Monthly Spend", value: "$13K ($3K+$10K)" },
+      { key: "Monthly Spend", value: "G: $3K · M: $10K" },
       { key: "Annual Revenue", value: "$300K" },
       { key: "Blended ROAS", value: "1.9×" },
       { key: "AOV", value: "$78" },
@@ -163,7 +163,7 @@ const ECOM_CLIENTS = [
     nda: true,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
-      { key: "Monthly Spend", value: "$35K ($15K+$20K)" },
+      { key: "Monthly Spend", value: "G: $15K · M: $20K" },
       { key: "Blended ROAS", value: "3.1×" },
       { key: "AOV", value: "$1,710" },
       { key: "CAC", value: "$545" },
