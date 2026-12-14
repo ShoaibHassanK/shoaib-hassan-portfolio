@@ -8,6 +8,12 @@
   --accent-3: #7C3AED;
   /* Violet */
   --accent-glow: rgba(37, 99, 235, 0.28);
+  --color-bg: #FFFFFF;
+  --color-surface: #F6F9FF;
+  --color-border: #E2E8F2;
+  --color-heading: var(--headline-color);
+  --color-primary: var(--accent);
+  --color-text-muted: #5B6B82;
   --gradient-brand: linear-gradient(135deg, #2563EB 0%, #06B6D4 100%);
   --gradient-aurora: linear-gradient(120deg, #2563EB 0%, #7C3AED 55%, #06B6D4 100%);
   --glass-bg: rgba(255, 255, 255, 0.72);

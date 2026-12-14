@@ -72,10 +72,11 @@
 }
 
 .filterActive {
-  background: var(--color-primary);
+  background: var(--gradient-brand);
   color: #fff !important;
-  border-color: var(--color-primary) !important;
+  border-color: transparent !important;
   font-weight: 600;
+  box-shadow: 0 4px 14px var(--accent-glow);
 }
 
 /* ── Grid: 3 columns (3,3,3,1) ────────────────────────────────── */

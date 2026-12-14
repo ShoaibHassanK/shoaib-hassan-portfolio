@@ -21,8 +21,7 @@ export default function Footer() {
                     <div className={styles.linkGroup}>
                         <div className={styles.groupLabel}>Connect</div>
                         <div className={styles.links}>
-                            <a href="https://www.upwork.com/freelancers/shoaibhassan" target="_blank" rel="noopener noreferrer" className={styles.link}>Upwork</a>
-                            <a href="https://www.linkedin.com/in/shoaibhassank" target="_blank" rel="noopener noreferrer" className={styles.link}>LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/shoaib-hassan-khan/" target="_blank" rel="noopener noreferrer" className={styles.link}>LinkedIn</a>
                             <a href="mailto:shoaib.hb28@gmail.com" className={styles.link}>Email</a>
                         </div>
                     </div>
