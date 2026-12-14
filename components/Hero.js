@@ -30,7 +30,7 @@ export default function Hero() {
                     <Link href="/book" className={styles.primaryCta}>
                         Get Your Free Audit
                     </Link>
-                    <Link href="#case-studies" className={styles.secondaryCta}>
+                    <Link href="#results" className={styles.secondaryCta}>
                         See My Work
                     </Link>
                 </div>

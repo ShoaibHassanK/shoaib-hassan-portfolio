@@ -6,10 +6,17 @@ import styles from './page.module.css';
 
 const CAREER_TIMELINE = [
     {
-        year: "Feb 2024 – Dec 2025",
+        year: "Apr 2026 – Present",
+        title: "Paid Media Manager",
+        company: "Höski",
+        focus: "Own paid media strategy, creative testing and budget allocation across Google and Meta. Optimize landing pages, keyword structures and audience targeting to scale qualified inbound leads, backed by ongoing market research and competitor ad audits.",
+        skills: "Tracking Infrastructure: GTM/GA4 setup and management for clean attribution and data-driven scaling. Competitor Ad Audits, Creative Testing, Budget Allocation."
+    },
+    {
+        year: "Feb 2024 – Mar 2026",
         title: "Performance Marketing Manager",
         company: "NAO MEDICAL",
-        focus: "Current Leadership Role. Managing $50K+ monthly ad spend for a leading healthcare provider, focusing on aggressive growth and efficiency. Successfully drove a 25% ROAS increase and 30% CAC reduction through strategic bid experiments.",
+        focus: "Managed $50K+ monthly ad spend for a leading healthcare provider, focusing on aggressive growth and efficiency. Drove a 25% ROAS increase and 30% CAC reduction through strategic bid experiments.",
         skills: "Advanced Tracking & Optimization: Google Ads Bid Experimentation, Enhanced/Offline Tracking Implementation, Google Conversion Center Optimization (via GTM/GA4 integration)."
     },
     {

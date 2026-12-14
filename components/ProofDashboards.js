@@ -19,7 +19,7 @@ const META_DASHBOARDS = [
 
 export default function ProofDashboards() {
     return (
-        <section className={styles.section}>
+        <section id="results" className={styles.section}>
             <div className="container">
                 <div className={styles.sectionHeader}>
                     <span className={styles.eyebrow}>Live Account Data</span>

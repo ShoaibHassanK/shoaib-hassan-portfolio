@@ -9,10 +9,12 @@
 }
 
 .scrolled {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(10px);
-    padding: 15px 0;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(37, 99, 235, 0.12);
+    box-shadow: 0 8px 32px rgba(11, 27, 58, 0.06);
 }
 
 .nav {
@@ -23,9 +25,12 @@
 
 .logo {
     font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--headline-color);
-    /* Updated to headline color */
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    background: var(--gradient-aurora);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     text-decoration: none;
     z-index: 1002;
 }
@@ -44,30 +49,52 @@
 
 .navLink {
     color: var(--headline-color);
-    /* Updated to headline color */
     text-decoration: none;
     font-weight: 500;
+    position: relative;
+    padding: 6px 0;
     transition: color 0.3s ease;
 }
 
-.navLink:hover {
+.navLink::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background: var(--gradient-brand);
+    border-radius: 2px;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+.navLink:hover,
+.active {
     color: var(--accent);
 }
 
+.navLink:hover::after,
+.active::after {
+    transform: scaleX(1);
+}
+
 .ctaButton {
-    background: var(--accent);
+    background: var(--gradient-brand);
     color: white;
-    padding: 10px 20px;
-    border-radius: 8px;
+    padding: 10px 22px;
+    border-radius: 100px;
+    box-shadow: 0 4px 16px var(--accent-glow);
     text-decoration: none;
     font-weight: 600;
     transition: all 0.3s ease;
 }
 
 .ctaButton:hover {
-    background: #005bb5;
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px var(--accent-glow);
+    box-shadow: 0 8px 24px var(--accent-glow);
+    filter: brightness(1.08);
 }
 
 /* Mobile Nav Elements */
@@ -85,7 +112,8 @@
     left: 0;
     width: 100%;
     height: 100vh;
-    background: white;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(20px);
     z-index: 1001;
     display: flex;
     justify-content: center;
@@ -107,17 +135,21 @@
 
 .mobileNavLink {
     font-size: 1.5rem;
-    font-weight: 700;
-    color: var(--headline-color);
-    /* Updated to headline color */
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    background: var(--gradient-aurora);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
     text-decoration: none;
 }
 
 .mobileCtaButton {
-    background: var(--accent);
+    background: var(--gradient-brand);
     color: white;
-    padding: 12px 30px;
-    border-radius: 8px;
+    padding: 12px 32px;
+    border-radius: 100px;
+    box-shadow: 0 6px 20px var(--accent-glow);
     text-decoration: none;
     font-weight: 600;
     font-size: 1.2rem;
