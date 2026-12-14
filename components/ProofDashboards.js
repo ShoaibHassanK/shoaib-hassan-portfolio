@@ -25,7 +25,7 @@ export default function ProofDashboards() {
                     <span className={styles.eyebrow}>Live Account Data</span>
                     <h2 className={styles.headline}>Trusted With Over $1 Million in Ad Spend</h2>
                     <p className={styles.sub}>
-                        Real dashboards from real accounts. These are screenshots from active campaigns across Google Ads and Meta Ads — not mockups, not projections.
+                        Real dashboards from real accounts. These are screenshots from active campaigns across Google Ads and Meta Ads. Not mockups, not projections.
                     </p>
                 </div>
 
@@ -33,8 +33,9 @@ export default function ProofDashboards() {
                     <div className={styles.platformLabel}>
                         <Image src="/google-ads-logo.png" alt="Google Ads" width={120} height={32} style={{ objectFit: 'contain' }} />
                         <span>Google Ads Accounts</span>
+                        <span className={styles.swipeHint}>Swipe →</span>
                     </div>
-                    <div className={styles.dashGrid}>
+                    <div className={styles.dashGrid} role="region" aria-label="Scrollable dashboard screenshots" tabIndex={0}>
                         {GOOGLE_DASHBOARDS.map((dash, i) => (
                             <div key={i} className={styles.dashCard}>
                                 <Image
@@ -51,10 +52,11 @@ export default function ProofDashboards() {
 
                 <div className={styles.platformBlock}>
                     <div className={styles.platformLabel}>
-                        <span className={styles.metaIcon}>f</span>
+                        <Image src="/facebook-logo.png" alt="Meta Ads" width={36} height={36} style={{ objectFit: 'contain', borderRadius: 8 }} />
                         <span>Meta Ads Accounts</span>
+                        <span className={styles.swipeHint}>Swipe →</span>
                     </div>
-                    <div className={styles.dashGrid}>
+                    <div className={styles.dashGrid} role="region" aria-label="Scrollable dashboard screenshots" tabIndex={0}>
                         {META_DASHBOARDS.map((dash, i) => (
                             <div key={i} className={styles.dashCard}>
                                 <Image

@@ -23,7 +23,7 @@ export default function Hero() {
                     Turn Ad Spend Into Predictable Revenue
                 </h1>
                 <p className={styles.subHeadline}>
-                    I'm Shoaib Hassan — a performance marketing specialist with 5+ years managing Google Ads and Meta Ads for ecommerce brands and local service businesses. Over $1 million in ad spend managed. Real results, no fluff.
+                    I'm Shoaib Hassan, a performance marketing specialist with 5+ years managing Google Ads and Meta Ads for ecommerce brands and local service businesses. Over $1 million in ad spend managed. Real results, no fluff.
                 </p>
 
                 <div className={styles.ctaGroup}>

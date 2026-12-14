@@ -90,7 +90,7 @@
 .emailButton:hover {
     background: var(--accent);
     transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(0, 102, 204, 0.3);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
 }
 
 .testimonialsHeadline {

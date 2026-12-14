@@ -85,12 +85,12 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.05em;
-    background: rgba(0, 102, 204, 0.1);
+    background: rgba(37, 99, 235, 0.1);
     padding: 4px 12px;
     border-radius: 20px;
-    border: 1px solid rgba(0, 102, 204, 0.2);
+    border: 1px solid rgba(37, 99, 235, 0.2);
     display: inline-block;
-    box-shadow: 0 2px 5px rgba(0, 102, 204, 0.1);
+    box-shadow: 0 2px 5px rgba(37, 99, 235, 0.1);
 }
 
 .resultText {

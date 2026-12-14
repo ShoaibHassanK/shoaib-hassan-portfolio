@@ -47,7 +47,7 @@
     /* text-4xl */
     line-height: 1.2;
     font-weight: 700;
-    color: #003366;
+    color: var(--headline-color);
     margin-bottom: 1.5rem;
 }
 
@@ -59,7 +59,7 @@
 }
 
 .highlight {
-    color: #0066CC;
+    color: var(--accent);
     display: inline-block;
     position: relative;
 }
@@ -70,7 +70,7 @@
     left: 0;
     width: 100%;
     height: 0.75rem;
-    background-color: #0066CC;
+    background-color: var(--accent);
     opacity: 0.1;
     z-index: -1;
     border-radius: 9999px;
@@ -138,7 +138,7 @@
     font-size: 1.875rem;
     /* text-3xl */
     font-weight: 700;
-    color: #003366;
+    color: var(--headline-color);
     margin-bottom: 0.5rem;
     line-height: 1.2;
 }
@@ -229,7 +229,7 @@
 .partnerHeadline {
     font-size: 2.25rem;
     font-weight: 700;
-    color: #003366;
+    color: var(--headline-color);
     margin-bottom: 3rem;
     line-height: 1.2;
 }
@@ -241,7 +241,7 @@
 }
 
 .blueText {
-    color: #0066CC;
+    color: var(--accent);
 }
 
 .timeline {
@@ -269,7 +269,7 @@
 }
 
 .dotActive {
-    background-color: #0066CC;
+    background-color: var(--accent);
 }
 
 .dotInactive {
@@ -300,7 +300,7 @@
 .timelineTitle {
     font-size: 1.25rem;
     font-weight: 700;
-    color: #003366;
+    color: var(--headline-color);
 }
 
 .rightColumn {
@@ -356,7 +356,7 @@
 
 .roleHighlight {
     background-color: #eff6ff;
-    color: #0066CC;
+    color: var(--accent);
     font-weight: 700;
     padding: 0.2rem 0.6rem;
     border-radius: 0.375rem;
@@ -365,12 +365,12 @@
 
 .brandTag {
     background-color: #E6F0FF;
-    color: #0066CC;
+    color: var(--accent);
     font-weight: 700;
     padding: 0.25rem 0.75rem;
     border-radius: 0.5rem;
-    border: 1px solid rgba(0, 102, 204, 0.15);
-    box-shadow: 0 1px 2px rgba(0, 102, 204, 0.05);
+    border: 1px solid rgba(37, 99, 235, 0.15);
+    box-shadow: 0 1px 2px rgba(37, 99, 235, 0.05);
     font-size: 1.125rem;
     /* Reduced to match logical flow */
     letter-spacing: -0.01em;
@@ -454,7 +454,7 @@
 .profileName {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #003366;
+    color: var(--headline-color);
 }
 
 .googlePartner {
@@ -488,7 +488,7 @@
 
 .statBadgeBlue {
     background-color: #E6F0FF;
-    color: #0066CC;
+    color: var(--accent);
     padding: 0.25rem 0.75rem;
     border-radius: 0.5rem;
     font-size: 0.875rem;
@@ -553,7 +553,7 @@
 .galleryHeadline {
     font-size: 2rem;
     font-weight: 700;
-    color: #003366;
+    color: var(--headline-color);
     line-height: 1.2;
 }
 
@@ -587,7 +587,7 @@
     padding: 1rem 1.5rem;
     font-size: 1.125rem;
     font-weight: 700;
-    color: #003366;
+    color: var(--headline-color);
     border-bottom: 1px solid #e2e8f0;
     text-align: left;
 }
@@ -646,7 +646,7 @@
 }
 
 .activeThumbnail {
-    border-color: #0066CC;
+    border-color: var(--accent);
     opacity: 1;
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
 }

@@ -6,46 +6,7 @@ import styles from './ChaosToProfit.module.css';
 
 const ChaosToProfit = () => {
     const [activeRoleIndex, setActiveRoleIndex] = useState(0);
-    const [activeDashIndex, setActiveDashIndex] = useState(0);
     const roles = ['Service', 'Ecommerce', 'SAAS'];
-
-    const dashboards = [
-        {
-            id: 1,
-            title: 'Lead Gen Result | Unlocking Profitable Scale via 42% CAC Efficiency',
-            src: '/dashboard-lead-gen-result-1.png'
-        },
-        {
-            id: 2,
-            title: 'Service Excellence | Data-Driven Lead Quality & Backend CPL Optimization',
-            src: '/dashboard-lead-gen-result-2.png'
-        },
-        {
-            id: 3,
-            title: 'Ecommerce Mastery | 18.6x ROAS: High-Margin Revenue Acceleration',
-            src: '/dashboard-ecommerce-result-1.png'
-        },
-        {
-            id: 4,
-            title: 'Market Expansion | Performance-First Strategy for New Vertical Growth',
-            src: '/lead-generation-new-york.png'
-        },
-        {
-            id: 5,
-            title: 'High-Intent Lead Gen | Multi-Channel Infrastructure for Scalable Intake',
-            src: '/dashboard-2.png'
-        },
-        {
-            id: 6,
-            title: 'Brand Launch | $0 to 8x ROAS: Scaling New Brands from Zero to Profit',
-            src: '/dashboard-3.png'
-        },
-        {
-            id: 7,
-            title: 'Ecommerce Alpha | Scaling PMax & Shopping for Maximum Market Share',
-            src: '/dashboard-4.png'
-        }
-    ];
 
     useEffect(() => {
         const interval = setInterval(() => {
@@ -57,52 +18,6 @@ const ChaosToProfit = () => {
     return (
         <section className={styles.section}>
             <div className={styles.container}>
-
-                {/* RESULTS GALLERY SECTION */}
-                <div className={styles.gallerySection}>
-                    <div className={styles.galleryHeaderWrapper}>
-                        <h2 className={styles.galleryHeadline}>
-                            Trusted with <span className={styles.highlight}>Over $1M+ Ad Spend</span><br />
-                            <span className={styles.gallerySubheadline}>Real Dashboards. Real Results.</span>
-                        </h2>
-                    </div>
-
-                    <div className={styles.featuredWrapper}>
-                        {/* Title Bar */}
-                        <div className={styles.dashboardTitle}>
-                            {dashboards[activeDashIndex].title}
-                        </div>
-
-                        {/* Large Featured Image */}
-                        <div className={styles.featuredImageContainer}>
-                            <Image
-                                src={dashboards[activeDashIndex].src}
-                                alt={`Result Dashboard ${activeDashIndex + 1}`}
-                                fill
-                                className={styles.featuredImage}
-                                priority
-                            />
-                        </div>
-
-                        {/* Thumbnail Navigation */}
-                        <div className={styles.thumbnailContainer}>
-                            {dashboards.map((dash, idx) => (
-                                <div
-                                    key={dash.id}
-                                    className={`${styles.thumbnailButton} ${idx === activeDashIndex ? styles.activeThumbnail : ''}`}
-                                    onClick={() => setActiveDashIndex(idx)}
-                                >
-                                    <Image
-                                        src={dash.src}
-                                        alt={`Thumbnail ${dash.id}`}
-                                        fill
-                                        className={styles.thumbnailCommon}
-                                    />
-                                </div>
-                            ))}
-                        </div>
-                    </div>
-                </div>
 
                 {/* PERFECT MARKETER / PROFILE SNAPSHOT SECTION */}
                 <div className={styles.splitSection}>
@@ -139,14 +54,14 @@ const ChaosToProfit = () => {
                             {/* Mad Libs Text */}
                             <div className={styles.madLibs}>
                                 <p>
-                                    <span style={{ fontWeight: 700, color: '#003366' }}>I help</span>{' '}
+                                    <span style={{ fontWeight: 700, color: '#0B1B3A' }}>I help</span>{' '}
                                     <span className={styles.roleHighlight}>
                                         {roles[activeRoleIndex]}
                                     </span>
                                 </p>
                                 <p>
                                     businesses with
-                                    <span className={styles.genericTag}>Google Ads</span>
+                                    <span className={styles.genericTag}>Google Ads &amp; Meta Ads</span>
                                 </p>
                                 <p>
                                     to achieve
@@ -170,7 +85,8 @@ const ChaosToProfit = () => {
                                     <h3 className={styles.profileName}>Shoaib Hassan</h3>
                                     <div className={styles.googlePartner}>
                                         <Image src="/google-ads-logo.png" width={24} height={24} alt="Google Ads" style={{ objectFit: 'contain' }} />
-                                        <span>Google Ads Expert</span>
+                                        <Image src="/facebook-logo.png" width={22} height={22} alt="Meta Ads" style={{ objectFit: 'contain', borderRadius: 4 }} />
+                                        <span>Google Ads &amp; Meta Ads Expert</span>
                                     </div>
 
                                     <div className={styles.statBadgeContainer}>
@@ -184,6 +100,7 @@ const ChaosToProfit = () => {
                             <div className={styles.bottomTags}>
                                 {[
                                     'Google Ads Specialist',
+                                    'Meta Ads Specialist',
                                     'eCommerce Growth',
                                     'Lead Gen',
                                     'Audit & Strategy',
