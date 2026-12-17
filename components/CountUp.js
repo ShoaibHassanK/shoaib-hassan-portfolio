@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 // Counts from 0 to `to` once, when scrolled into view. Final value is the server-rendered default.
-export default function CountUp({ to, prefix = "", suffix = "", decimals = 0, duration = 1400 }) {
+export default function CountUp({ to, prefix = "", suffix = "", decimals = 0, commas = false, duration = 1400 }) {
     const ref = useRef(null);
     const [value, setValue] = useState(to);
 
@@ -27,5 +27,5 @@ export default function CountUp({ to, prefix = "", suffix = "", decimals = 0, du
         return () => { io.disconnect(); cancelAnimationFrame(frame); };
     }, [to, duration]);
 
-    return <span ref={ref}>{prefix}{value.toFixed(decimals)}{suffix}</span>;
+    return <span ref={ref}>{prefix}{commas ? value.toLocaleString("en-US", { minimumFractionDigits: decimals, maximumFractionDigits: decimals }) : value.toFixed(decimals)}{suffix}</span>;
 }

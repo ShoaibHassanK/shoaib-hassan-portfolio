@@ -14,6 +14,7 @@ export default function Footer() {
                         <div className={styles.groupLabel}>Navigation</div>
                         <div className={styles.links}>
                             <Link href="/" className={styles.link}>Home</Link>
+                            <Link href="/tracking" className={styles.link}>Tracking</Link>
                             <Link href="/about" className={styles.link}>About Me</Link>
                             <Link href="/book" className={styles.link}>Book a Call</Link>
                         </div>

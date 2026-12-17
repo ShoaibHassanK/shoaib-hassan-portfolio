@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import CountText from "./CountText";
 import styles from "./EcomClients.module.css";
 
 const ECOM_CLIENTS = [
@@ -15,7 +16,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "G: $11K · M: $4K" },
       { key: "Annual Revenue", value: "$7M" },
-      { key: "Blended ROAS", value: "17×" },
+      { key: "MER (Blended ROAS)", value: "17×" },
       { key: "AOV", value: "$970" },
       { key: "CAC", value: "$145" },
     ],
@@ -30,7 +31,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "£2,500" },
       { key: "Annual Revenue", value: "£350K" },
-      { key: "Blended ROAS", value: "2.9×" },
+      { key: "MER (Blended ROAS)", value: "2.9×" },
       { key: "AOV", value: "£71" },
       { key: "CAC", value: "£25" },
     ],
@@ -45,7 +46,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "G: $2K · M: $1.5K" },
       { key: "Annual Revenue", value: "$275K" },
-      { key: "Blended ROAS", value: "2×" },
+      { key: "MER (Blended ROAS)", value: "2×" },
       { key: "AOV", value: "$54" },
       { key: "CAC", value: "$27" },
     ],
@@ -60,7 +61,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "G: $15K · M: $35K" },
       { key: "Annual Revenue", value: "$1.5M" },
-      { key: "Blended ROAS", value: "6.5×" },
+      { key: "MER (Blended ROAS)", value: "6.5×" },
       { key: "AOV", value: "$61" },
       { key: "CAC", value: "$10" },
     ],
@@ -76,7 +77,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "$3,000" },
       { key: "Annual Revenue", value: "$800K" },
-      { key: "Blended ROAS", value: "7×" },
+      { key: "MER (Blended ROAS)", value: "7×" },
       { key: "AOV", value: "$249" },
       { key: "CAC", value: "$32" },
     ],
@@ -91,7 +92,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "$2,500" },
       { key: "Annual Revenue", value: "$325K" },
-      { key: "Blended ROAS", value: "2.9×" },
+      { key: "MER (Blended ROAS)", value: "2.9×" },
       { key: "AOV", value: "$65" },
       { key: "CAC", value: "$37" },
     ],
@@ -106,7 +107,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "G: $5K · M: $5K" },
       { key: "Annual Revenue", value: "$1.5M" },
-      { key: "Blended ROAS", value: "6.5×" },
+      { key: "MER (Blended ROAS)", value: "6.5×" },
       { key: "AOV", value: "$1,820" },
       { key: "CAC", value: "$280" },
     ],
@@ -121,7 +122,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "G: $20K · M: $40K" },
       { key: "Annual Revenue", value: "$1.25M" },
-      { key: "Blended ROAS", value: "2.65×" },
+      { key: "MER (Blended ROAS)", value: "2.65×" },
       { key: "AOV", value: "$90" },
       { key: "CAC", value: "$35" },
     ],
@@ -136,7 +137,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "G: $3K · M: $10K" },
       { key: "Annual Revenue", value: "$300K" },
-      { key: "Blended ROAS", value: "1.9×" },
+      { key: "MER (Blended ROAS)", value: "1.9×" },
       { key: "AOV", value: "$78" },
       { key: "CAC", value: "$42" },
     ],
@@ -151,7 +152,7 @@ const ECOM_CLIENTS = [
     metrics: [
       { key: "Monthly Spend", value: "$15,000" },
       { key: "Annual Revenue", value: "$550K" },
-      { key: "Blended ROAS", value: "3.3×" },
+      { key: "MER (Blended ROAS)", value: "3.3×" },
       { key: "AOV", value: "$1,215" },
       { key: "CAC", value: "$370" },
     ],
@@ -165,7 +166,7 @@ const ECOM_CLIENTS = [
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
       { key: "Monthly Spend", value: "G: $15K · M: $20K" },
-      { key: "Blended ROAS", value: "3.1×" },
+      { key: "MER (Blended ROAS)", value: "3.1×" },
       { key: "AOV", value: "$1,710" },
       { key: "CAC", value: "$545" },
     ],
@@ -194,13 +195,12 @@ export default function EcomClients() {
     <section id="ecommerce" className={styles.section}>
       <div className={`container ${styles.container}`}>
         <div className={styles.header}>
-          <span className={styles.eyebrow}>Ecommerce</span>
           <h2 className={styles.title}>
             Ecommerce Brands I've Scaled
           </h2>
           <p className={styles.subtitle}>
-            {ECOM_CLIENTS.length} brands across UK &amp; US markets — Google Ads, Meta Ads, and both.
-            Monthly spend shown. All ROAS is blended. Annual revenue = whole business.
+            {ECOM_CLIENTS.length} brands across UK and US markets, on Google Ads, Meta Ads, or both.
+            Monthly spend shown. ROAS is blended, so it equals MER: total revenue divided by total ad spend. Annual revenue is the whole business.
           </p>
         </div>
 
@@ -257,7 +257,7 @@ export default function EcomClients() {
                 <div className={styles.metricsGrid}>
                   {client.metrics.map((m) => (
                     <div key={m.key} className={styles.metric}>
-                      <span className={styles.metricValue}>{m.value}</span>
+                      <span className={styles.metricValue}><CountText text={m.value} /></span>
                       <span className={styles.metricKey}>{m.key}</span>
                     </div>
                   ))}

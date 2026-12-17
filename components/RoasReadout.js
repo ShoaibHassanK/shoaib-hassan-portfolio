@@ -43,7 +43,7 @@ export default function RoasReadout() {
                 <span className={styles.metric}>ROAS</span>
             </div>
 
-            <svg viewBox="0 0 420 250" className={styles.chart} role="img" aria-hidden="true">
+            <svg viewBox="0 0 420 192" className={styles.chart} role="img" aria-hidden="true">
                 {[1, 2, 3].map((v) => (
                     <g key={v}>
                         <line x1="40" x2="400" y1={y(v)} y2={y(v)} className={v === 1 ? styles.spendLine : styles.grid} />

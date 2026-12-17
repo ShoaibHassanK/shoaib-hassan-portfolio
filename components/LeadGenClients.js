@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import CountText from "./CountText";
 import styles from "./LeadGenClients.module.css";
 
 const LEADGEN_CLIENTS = [
@@ -16,7 +17,7 @@ const LEADGEN_CLIENTS = [
       { key: "Monthly Spend", value: "G: $50K · M: $5K" },
       { key: "Cost Per Patient", value: "$62" },
       { key: "Avg Ticket", value: "$175" },
-      { key: "Blended ROAS", value: "3×" },
+      { key: "MER (Blended ROAS)", value: "3×" },
     ],
     highlight: "35% decrease in cost per conversion",
   },
@@ -162,7 +163,6 @@ export default function LeadGenClients() {
     <section id="lead-gen" className={styles.section}>
       <div className={`container ${styles.container}`}>
         <div className={styles.header}>
-          <span className={styles.eyebrow}>Lead Generation</span>
           <h2 className={styles.title}>
             Lead Gen Clients I've Built For
           </h2>
@@ -223,7 +223,7 @@ export default function LeadGenClients() {
                 <div className={styles.metricsRow}>
                   {client.metrics.map((m) => (
                     <div key={m.key} className={styles.metric}>
-                      <span className={styles.metricValue}>{m.value}</span>
+                      <span className={styles.metricValue}><CountText text={m.value} /></span>
                       <span className={styles.metricKey}>{m.key}</span>
                     </div>
                   ))}

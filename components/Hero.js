@@ -24,7 +24,7 @@ export default function Hero() {
                         Turn ad spend into predictable revenue
                     </h1>
                     <p className={styles.subHeadline}>
-                        I'm Shoaib Hassan. I run Google Ads and Meta Ads for ecommerce brands and local service businesses, and I judge every account against its break-even ROAS, not the platform's reported number.
+                        I'm Shoaib Hassan. I run Google Ads and Meta Ads for ecommerce brands and local service businesses. I judge every account on MER, the number that shows how the business is really doing, check it against break-even ROAS, and scale on LTV:CAC and new-customer acquisition cost.
                     </p>
 
                     <div className={styles.ctaGroup}>

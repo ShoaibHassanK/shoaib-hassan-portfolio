@@ -71,23 +71,108 @@
     cursor: pointer;
 }
 
-.result {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    margin: 18px 0 20px;
-    padding-top: 18px;
-    border-top: 1px solid #dbe4f3;
+.inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
 }
 
-.resultLabel {
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.8rem;
     color: var(--text-secondary);
     font-weight: 500;
 }
 
+.field input {
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--headline-color);
+    padding: 10px 12px;
+    border: 1.5px solid #cbd7ec;
+    border-radius: 8px;
+    background: #fff;
+    width: 100%;
+}
+
+.hint {
+    margin: 8px 0 0;
+    font-size: 0.78rem;
+    color: #7a8aa3;
+}
+
+.results {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 18px 0 22px;
+    padding-top: 18px;
+    border-top: 1px solid #dbe4f3;
+}
+
+.good { color: var(--accent); }
+.bad { color: var(--warn); }
+
+.verdict {
+    margin-top: 18px;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--headline-color);
+    font-weight: 500;
+}
+
+.numbers {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0;
+    margin-top: 64px;
+    border-top: 1px solid #e6ecf6;
+}
+
+.number {
+    padding: 28px 28px 0 0;
+}
+
+.number + .number {
+    padding-left: 28px;
+    border-left: 1px solid #e6ecf6;
+}
+
+.numberName {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin-bottom: 6px;
+}
+
+.formula {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.use {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 42ch;
+}
+
+.resultLabel {
+    display: block;
+    color: var(--text-secondary);
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
 .resultValue {
     font-family: var(--font-display), sans-serif;
-    font-size: clamp(2.6rem, 5vw, 3.6rem);
+    font-size: clamp(2.2rem, 4vw, 3rem);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1;
@@ -156,14 +241,11 @@
 .loseText { color: var(--warn); }
 .winText { color: var(--accent); }
 
-.example2 {
-    margin-top: 18px;
-    font-size: 0.95rem;
-    line-height: 1.55;
-    color: var(--text-secondary);
-}
 
 @media (max-width: 860px) {
     .section { padding: 64px 0; }
     .grid { grid-template-columns: 1fr; gap: 36px; }
+    .numbers { grid-template-columns: 1fr; }
+    .number, .number + .number { padding: 22px 0 0; border-left: none; }
+    .inputs { grid-template-columns: 1fr; }
 }

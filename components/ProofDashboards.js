@@ -36,7 +36,6 @@ export default function ProofDashboards() {
         <section id="results" className={styles.section}>
             <div className="container">
                 <div className={styles.sectionHeader}>
-                    <span className={styles.eyebrow}>Live Account Data</span>
                     <h2 className={styles.headline}>Trusted With Over $1 Million in Ad Spend</h2>
                     <p className={styles.sub}>
                         Real dashboards from real accounts. Screenshots from active Google Ads and Meta Ads campaigns, not mockups or projections. Tap any screenshot to read the numbers.
@@ -45,7 +44,7 @@ export default function ProofDashboards() {
 
                 <div className={styles.platformBlock}>
                     <div className={styles.platformLabel}>
-                        <Image src="/google-ads-logo.png" alt="Google Ads" width={120} height={32} style={{ objectFit: 'contain' }} />
+                        <Image src="/google-ads-logo.png" alt="Google Ads" width={32} height={32} style={{ objectFit: 'contain' }} />
                         <span>Google Ads Accounts</span>
                         <span className={styles.swipeHint}>Swipe →</span>
                     </div>
