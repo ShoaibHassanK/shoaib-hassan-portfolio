@@ -167,7 +167,7 @@ export default function LeadGenClients() {
             Lead Gen Clients I've Built For
           </h2>
           <p className={styles.subtitle}>
-            {LEADGEN_CLIENTS.length} businesses across healthcare, legal, home services, and B2B.
+            Selected businesses across healthcare, legal, home services, and B2B.
             Monthly spend, cost per lead, and average ticket size.
           </p>
         </div>

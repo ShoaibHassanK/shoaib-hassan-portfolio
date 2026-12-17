@@ -10,7 +10,7 @@ const ECOM_CLIENTS = [
   {
     name: "BLD Marine",
     label: "Marine Equipment",
-    image: "/work-bld-marine.png",
+    image: "/work-bld-marine.jpg",
     nda: false,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
@@ -40,7 +40,7 @@ const ECOM_CLIENTS = [
   {
     name: "Pure Raw Honey",
     label: "Health & Wellness",
-    image: "/work-pure-raw-honey.png",
+    image: "/work-pure-raw-honey.jpg",
     nda: false,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
@@ -55,7 +55,7 @@ const ECOM_CLIENTS = [
   {
     name: "Swedish Candy Land",
     label: "Specialty Food",
-    image: "/work-swedish-candy.png",
+    image: "/work-swedish-candy.jpg",
     nda: false,
     platform: ["Google Ads", "Meta Ads"],
     metrics: [
