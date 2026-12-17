@@ -72,12 +72,11 @@
 }
 
 .filterActive {
-  background: var(--gradient-brand);
+  background: var(--accent);
   color: #fff !important;
   border-color: transparent !important;
   font-weight: 600;
-  box-shadow: 0 4px 14px var(--accent-glow);
-}
+  }
 
 /* ── Grid ─────────────────────────────────────────────────────── */
 .grid {

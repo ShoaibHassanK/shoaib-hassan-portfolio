@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from 'react';
 import Image from 'next/image';
 import styles from './ProofDashboards.module.css';
 
@@ -18,6 +19,19 @@ const META_DASHBOARDS = [
 ];
 
 export default function ProofDashboards() {
+    const [open, setOpen] = useState(null);
+
+    useEffect(() => {
+        if (!open) return;
+        const onKey = (e) => e.key === 'Escape' && setOpen(null);
+        document.addEventListener('keydown', onKey);
+        document.body.style.overflow = 'hidden';
+        return () => {
+            document.removeEventListener('keydown', onKey);
+            document.body.style.overflow = '';
+        };
+    }, [open]);
+
     return (
         <section id="results" className={styles.section}>
             <div className="container">
@@ -25,7 +39,7 @@ export default function ProofDashboards() {
                     <span className={styles.eyebrow}>Live Account Data</span>
                     <h2 className={styles.headline}>Trusted With Over $1 Million in Ad Spend</h2>
                     <p className={styles.sub}>
-                        Real dashboards from real accounts. These are screenshots from active campaigns across Google Ads and Meta Ads. Not mockups, not projections.
+                        Real dashboards from real accounts. Screenshots from active Google Ads and Meta Ads campaigns, not mockups or projections. Tap any screenshot to read the numbers.
                     </p>
                 </div>
 
@@ -37,7 +51,7 @@ export default function ProofDashboards() {
                     </div>
                     <div className={styles.dashGrid} role="region" aria-label="Scrollable dashboard screenshots" tabIndex={0}>
                         {GOOGLE_DASHBOARDS.map((dash, i) => (
-                            <div key={i} className={styles.dashCard}>
+                            <button key={i} type="button" className={styles.dashCard} onClick={() => setOpen(dash)} aria-label={`Enlarge: ${dash.alt}`}>
                                 <Image
                                     src={dash.src}
                                     alt={dash.alt}
@@ -45,7 +59,7 @@ export default function ProofDashboards() {
                                     height={420}
                                     style={{ width: '100%', height: 'auto', objectFit: 'cover' }}
                                 />
-                            </div>
+                            </button>
                         ))}
                     </div>
                 </div>
@@ -58,7 +72,7 @@ export default function ProofDashboards() {
                     </div>
                     <div className={styles.dashGrid} role="region" aria-label="Scrollable dashboard screenshots" tabIndex={0}>
                         {META_DASHBOARDS.map((dash, i) => (
-                            <div key={i} className={styles.dashCard}>
+                            <button key={i} type="button" className={styles.dashCard} onClick={() => setOpen(dash)} aria-label={`Enlarge: ${dash.alt}`}>
                                 <Image
                                     src={dash.src}
                                     alt={dash.alt}
@@ -66,11 +80,24 @@ export default function ProofDashboards() {
                                     height={420}
                                     style={{ width: '100%', height: 'auto', objectFit: 'cover' }}
                                 />
-                            </div>
+                            </button>
                         ))}
                     </div>
                 </div>
             </div>
+
+            {open && (
+                <div className={styles.lightbox} role="dialog" aria-modal="true" aria-label={open.alt} onClick={() => setOpen(null)}>
+                    <button type="button" className={styles.close} onClick={() => setOpen(null)} aria-label="Close">Close</button>
+                    <Image
+                        src={open.src}
+                        alt={open.alt}
+                        width={1600}
+                        height={900}
+                        style={{ width: 'auto', height: 'auto', maxWidth: '96vw', maxHeight: '86vh' }}
+                    />
+                </div>
+            )}
         </section>
     );
 }

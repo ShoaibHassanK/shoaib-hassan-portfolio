@@ -2,31 +2,14 @@
 
 import { motion } from "framer-motion";
 
-export default function FadeIn({ children, delay = 0, direction = "up", className = "" }) {
-    const variants = {
-        hidden: {
-            opacity: 0,
-            y: direction === "up" ? 40 : direction === "down" ? -40 : 0,
-            x: direction === "left" ? 40 : direction === "right" ? -40 : 0,
-        },
-        visible: {
-            opacity: 1,
-            y: 0,
-            x: 0,
-            transition: {
-                duration: 0.8,
-                ease: [0.25, 0.25, 0.25, 0.75],
-                delay: delay,
-            },
-        },
-    };
-
+// Opacity-only reveal. Position never shifts, so numbers and screenshots stay readable while loading.
+export default function FadeIn({ children, delay = 0, className = "" }) {
     return (
         <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, margin: "-100px" }}
-            variants={variants}
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            viewport={{ once: true, margin: "-60px" }}
+            transition={{ duration: 0.5, delay, ease: "easeOut" }}
             className={className}
         >
             {children}

@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ProofDashboards from "@/components/ProofDashboards";
+import BreakEven from "@/components/BreakEven";
 import EcomClients from "@/components/EcomClients";
 import LeadGenClients from "@/components/LeadGenClients";
 import ChaosToProfit from "@/components/ChaosToProfit";
@@ -15,6 +16,9 @@ export default function Home() {
       <Hero />
       <FadeIn>
         <ProofDashboards />
+      </FadeIn>
+      <FadeIn>
+        <BreakEven />
       </FadeIn>
       <FadeIn>
         <EcomClients />

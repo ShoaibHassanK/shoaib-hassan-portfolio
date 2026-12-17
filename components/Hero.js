@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
+import CountUp from './CountUp';
+import RoasReadout from './RoasReadout';
 import styles from './Hero.module.css';
 
 const CLIENTS = [
@@ -15,52 +17,47 @@ const CLIENTS = [
 export default function Hero() {
     return (
         <section className={styles.heroSection}>
-            <div className={`container ${styles.content}`}>
-                <div className={styles.badge}>
-                    Google Ads &amp; Meta Ads Specialist
-                </div>
-                <h1 className={styles.headline}>
-                    Turn Ad Spend Into Predictable Revenue
-                </h1>
-                <p className={styles.subHeadline}>
-                    I'm Shoaib Hassan, a performance marketing specialist with 5+ years managing Google Ads and Meta Ads for ecommerce brands and local service businesses. Over $1 million in ad spend managed. Real results, no fluff.
-                </p>
+            <div className={`container ${styles.heroGrid}`}>
+                <div className={styles.copy}>
+                    <p className={styles.role}>Google Ads and Meta Ads specialist</p>
+                    <h1 className={styles.headline}>
+                        Turn ad spend into predictable revenue
+                    </h1>
+                    <p className={styles.subHeadline}>
+                        I'm Shoaib Hassan. I run Google Ads and Meta Ads for ecommerce brands and local service businesses, and I judge every account against its break-even ROAS, not the platform's reported number.
+                    </p>
 
-                <div className={styles.ctaGroup}>
-                    <Link href="/book" className={styles.primaryCta}>
-                        Get Your Free Audit
-                    </Link>
-                    <Link href="#results" className={styles.secondaryCta}>
-                        See My Work
-                    </Link>
-                </div>
+                    <div className={styles.ctaGroup}>
+                        <Link href="/book" className={styles.primaryCta}>
+                            Book your free audit
+                        </Link>
+                        <Link href="#results" className={styles.secondaryCta}>
+                            See account dashboards
+                        </Link>
+                    </div>
 
-                <div className={styles.trustBar}>
-                    <div className={styles.trustStat}>
-                        <span className={styles.trustValue}>$1M+</span>
-                        <span className={styles.trustLabel}>Ad Spend Managed</span>
-                    </div>
-                    <div className={styles.trustDivider} />
-                    <div className={styles.trustStat}>
-                        <span className={styles.trustValue}>Avg. 25%</span>
-                        <span className={styles.trustLabel}>CAC Reduction</span>
-                    </div>
-                    <div className={styles.trustDivider} />
-                    <div className={styles.trustStat}>
-                        <span className={styles.trustValue}>50+</span>
-                        <span className={styles.trustLabel}>Clients Managed</span>
-                    </div>
-                    <div className={styles.trustDivider} />
-                    <div className={styles.trustStat}>
-                        <span className={styles.trustValue}>5+</span>
-                        <span className={styles.trustLabel}>Years Experience</span>
-                    </div>
+                    <dl className={styles.stats}>
+                        <div className={styles.stat}>
+                            <dt className={styles.statLabel}>Ad spend managed</dt>
+                            <dd className={styles.statValue}><CountUp to={1} prefix="$" suffix="M+" /></dd>
+                        </div>
+                        <div className={styles.stat}>
+                            <dt className={styles.statLabel}>Average CAC reduction</dt>
+                            <dd className={styles.statValue}><CountUp to={25} suffix="%" /></dd>
+                        </div>
+                        <div className={styles.stat}>
+                            <dt className={styles.statLabel}>Clients managed</dt>
+                            <dd className={styles.statValue}><CountUp to={50} suffix="+" /></dd>
+                        </div>
+                        <div className={styles.stat}>
+                            <dt className={styles.statLabel}>Years in paid media</dt>
+                            <dd className={styles.statValue}><CountUp to={5} suffix="+" /></dd>
+                        </div>
+                    </dl>
                 </div>
 
-                <div className={styles.verticalTags}>
-                    {['eCommerce', 'Healthcare', 'Legal', 'Home Services', 'B2B'].map((v) => (
-                        <span key={v} className={styles.verticalTag}>{v}</span>
-                    ))}
+                <div className={styles.visual}>
+                    <RoasReadout />
                 </div>
             </div>
 

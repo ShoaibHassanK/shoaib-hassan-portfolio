@@ -44,7 +44,7 @@
     top: 0;
     width: 16px;
     height: 16px;
-    background: var(--gradient-brand);
+    background: var(--accent);
     border-radius: 50%;
     border: 4px solid white;
     box-shadow: 0 0 0 2px var(--accent), 0 0 14px var(--accent-glow);

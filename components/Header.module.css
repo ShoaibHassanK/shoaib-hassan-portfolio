@@ -27,10 +27,7 @@
     font-size: 1.5rem;
     font-weight: 800;
     letter-spacing: -0.02em;
-    background: var(--gradient-aurora);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--headline-color);
     text-decoration: none;
     z-index: 1002;
 }
@@ -63,7 +60,7 @@
     bottom: 0;
     height: 2px;
     width: 100%;
-    background: var(--gradient-brand);
+    background: var(--accent);
     border-radius: 2px;
     transform: scaleX(0);
     transform-origin: left;
@@ -81,7 +78,7 @@
 }
 
 .ctaButton {
-    background: var(--gradient-brand);
+    background: var(--accent);
     color: white;
     padding: 10px 22px;
     border-radius: 100px;
@@ -137,15 +134,12 @@
     font-size: 1.5rem;
     font-weight: 800;
     letter-spacing: -0.02em;
-    background: var(--gradient-aurora);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    color: var(--headline-color);
     text-decoration: none;
 }
 
 .mobileCtaButton {
-    background: var(--gradient-brand);
+    background: var(--accent);
     color: white;
     padding: 12px 32px;
     border-radius: 100px;
