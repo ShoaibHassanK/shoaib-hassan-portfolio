@@ -7,24 +7,6 @@ import styles from "./BreakEven.module.css";
 const MAX_ROAS = 8; // right edge of the scale
 const money = (n) => `$${Math.round(n).toLocaleString("en-US")}`;
 
-const NUMBERS = [
-    {
-        name: "MER",
-        formula: "Total revenue ÷ total ad spend",
-        use: "Judges the whole business. Platform ROAS can claim the same sale twice across Google and Meta, MER cannot.",
-    },
-    {
-        name: "Break-even ROAS",
-        formula: "1 ÷ gross margin",
-        use: "The floor. Below it, every extra dollar of spend loses money, whatever the dashboard says.",
-    },
-    {
-        name: "LTV:CAC",
-        formula: "Customer lifetime gross profit ÷ cost to acquire them",
-        use: "Decides how hard to scale. 3:1 is the usual benchmark. MER includes returning buyers, so I track new-customer CAC on its own.",
-    },
-];
-
 export default function BreakEven() {
     const [margin, setMargin] = useState(40);
     const [revenue, setRevenue] = useState(100000);
@@ -104,16 +86,6 @@ export default function BreakEven() {
                             : `MER is below break-even. After ad spend, the business is ${money(Math.abs(profitAfterAds))} a month short, before other costs.`}
                     </p>
                 </div>
-            </div>
-
-            <div className={`container ${styles.numbers}`}>
-                {NUMBERS.map((n) => (
-                    <div key={n.name} className={styles.number}>
-                        <h3 className={styles.numberName}>{n.name}</h3>
-                        <p className={styles.formula}>{n.formula}</p>
-                        <p className={styles.use}>{n.use}</p>
-                    </div>
-                ))}
             </div>
         </section>
     );

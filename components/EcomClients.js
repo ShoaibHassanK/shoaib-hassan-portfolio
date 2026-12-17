@@ -199,8 +199,8 @@ export default function EcomClients() {
             Ecommerce Brands I've Scaled
           </h2>
           <p className={styles.subtitle}>
-            {ECOM_CLIENTS.length} brands across UK and US markets, on Google Ads, Meta Ads, or both.
-            Monthly spend shown. ROAS is blended, so it equals MER: total revenue divided by total ad spend. Annual revenue is the whole business.
+            Selected ecommerce brands across the UK and US, on Google Ads, Meta Ads, or both.
+            Monthly ad spend shown. ROAS is blended across the whole business.
           </p>
         </div>
 
