@@ -38,7 +38,7 @@ export const metadata = {
     siteName: "Shoaib Hassan Portfolio",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-share.png",
         width: 1200,
         height: 630,
         alt: "Shoaib Hassan - Google & Meta Ads Expert",
@@ -52,7 +52,7 @@ export const metadata = {
     title: "Shoaib Hassan | Google & Meta Ads Expert",
     description:
       "Performance marketing specialist managing over $1 million in ad spend across Google Ads and Meta Ads.",
-    images: ["/og-image.png"],
+    images: ["/og-share.png"],
   },
 };
 
