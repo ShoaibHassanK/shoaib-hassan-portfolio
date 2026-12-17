@@ -9,14 +9,14 @@ const CASE_STUDIES = [
         id: 'bld-marine',
         client: 'BLD Marines',
         context: 'Marine Equipment Supplier',
-        image: '/work-bld-marine.png',
+        image: '/work-bld-marine.jpg',
         result: '25% Decrease in Cost Per Conversion & 35% Increase ROAS'
     },
     {
         id: 'nao-medical',
         client: 'Nao Medical',
         context: 'Healthcare Organization',
-        image: '/work-nao-medical.png',
+        image: '/images/leadgen/nao-medical.jpg',
         result: '35% Decrease in Cost Per Conversion in 3 months'
     },
     {
@@ -30,14 +30,14 @@ const CASE_STUDIES = [
         id: 'guardian-storage',
         client: 'Guardian Storage',
         context: 'Multi-Location Storage Services',
-        image: '/work-guardian.jpg',
+        image: '/images/leadgen/guardian-storage.jpg',
         result: 'Lowered cost per lead by 15% while increasing lead volume by 25% in less than 45 days'
     },
     {
         id: 'al-mamourah',
         client: 'Al-Mamourah',
         context: 'Premium Bespoke Tailor',
-        image: '/work-al-mamourah.png',
+        image: '/images/leadgen/al-mamourah.jpg',
         result: 'Cut lead costs by 25% in just 3 months'
     }
 ];
