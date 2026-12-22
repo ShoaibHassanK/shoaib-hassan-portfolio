@@ -51,7 +51,8 @@ export default function Header() {
                     {isMenuOpen ? <X size={24} color="#0B1B3A" /> : <Menu size={24} color="#0B1B3A" />}
                 </button>
 
-                {/* Mobile Navigation Overlay */}
+            </div>
+        {/* overlay lives outside the glass bar so position:fixed is relative to the screen */}
                 <div className={`${styles.mobileNav} ${isMenuOpen ? styles.mobileNavOpen : ''}`}>
                     <div className={styles.mobileNavLinks}>
                         <Link href="/" className={styles.mobileNavLink} onClick={toggleMenu}>Home</Link>
@@ -64,7 +65,6 @@ export default function Header() {
                         </Link>
                     </div>
                 </div>
-            </div>
         </header>
     );
 }
